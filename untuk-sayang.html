@@ -268,7 +268,15 @@ var PH=[
   {s:'img/foto-28.jpg',c:''},
   {s:'img/foto-29.jpg',c:''},
   {s:'img/foto-30.jpg',c:''},
-  {s:'img/foto-31.jpg',c:''}
+  {s:'img/foto-31.jpg',c:''},
+  {s:'img/foto-32.jpg',c:''},
+  {s:'img/foto-33.jpg',c:''},
+  {s:'img/foto-34.jpg',c:''},
+  {s:'img/foto-35.jpg',c:''},
+  {s:'img/foto-36.jpg',c:''},
+  {s:'img/foto-37.jpg',c:''},
+  {s:'img/foto-38.jpg',c:''},
+  {s:'img/foto-39.jpg',c:''}
 ];
 // ================================
 var $=i=>document.getElementById(i),qa=s=>[].slice.call(document.querySelectorAll(s));
@@ -380,13 +388,16 @@ function pIg(){return '<div class="pbar gb"><button data-back>‹</button><b sty
 function pTt(o){return '<div class="pbar gb"><button data-back>‹</button>'+logo(o,24)+'<b style="flex:1;text-align:center;margin-right:30px">keisya.sr</b></div><div class="pc gp tk ctr">'+ph(0,96,'av',1)+'<b class="un">@keisya.sr</b><div>Keisya Suci Ramadhani</div><div class="cst"><span><b>482</b>Mengikuti</span><span><b>1,2 jt</b>Pengikut</span><span><b>3,4 jt</b>Suka</span></div><button class="tkf" data-follow>Ikuti</button><div class="bio">Wanita tercantik di dunia<br>Senyum yang bikin hari orang lain cerah</div><div class="tabs3"><span class="on">'+ic('<path d="M4 6h16M4 12h16M4 18h16"/>',22)+'</span><span>'+ic(IC.lock,22)+'</span><span>'+ic(IC.heart,22)+'</span></div><div class="g3">'+tiles(12,'tt')+'</div></div>'}
 function pPin(o){var H=[240,180,200,260,170,220,190,250];return '<div class="pbar gb"><button data-back>‹</button>'+logo(o,26)+'<span class="pins">Telusuri</span></div><div class="pc gp ctr">'+ph(0,110,'av',1)+'<h1>Keisya Suci Ramadhani</h1><div class="gr" style="color:var(--mut)">@keisyasr</div><div style="margin:8px 0">1,2 jt pengikut · 482 mengikuti</div><div class="bio">Wanita tercantik di dunia. Kumpulan inspirasi senyum dan hal-hal yang bikin hari cerah.</div><button class="pns" data-share>Bagikan</button><button class="pnf" data-follow>Ikuti</button><div class="tabs3" style="margin-top:20px"><span class="on"><b>Dibuat</b></span><span><b>Tersimpan</b></span></div><div class="mas" style="margin-top:12px">'+H.concat(H).map((h,k)=>'<div class="gi">'+ph(k,h,'',1)+'</div>').join('')+'</div></div>'}
 function pGrid(id){var o=S[id];return id=='ig'?pIg():id=='tt'?pTt(o):pPin(o)}
-function pYt(id){var o=S[id];return '<div class="yh"><button data-back>‹</button>'+logo(o,28)+'<span class="yl">YouTube</span><span class="yr">'+ic(IC.srch,22)+'<span class="yav">K</span></span></div><div class="pl2" id="pl"><div class="sl"></div><div class="cpn"></div><div class="big">'+PLAY+'</div><div class="pgb"><i></i></div></div>'
+var VM={'v1':'videos/video-1.mp4','v2':'videos/video-2.mp4'};
+function pYt(id){var o=S[id],v=VM[id];return '<div class="yh"><button data-back>‹</button>'+logo(o,28)+'<span class="yl">YouTube</span><span class="yr">'+ic(IC.srch,22)+'<span class="yav">K</span></span></div>'
+ +(v?'<div class="pl2"><video id="vdo" src="'+v+'" controls playsinline autoplay style="width:100%;height:100%;object-fit:contain;background:#000" poster="'+(PH.length?PH[o.th%PH.length].s:'')+'"></video></div>'
+    :'<div class="pl2" id="pl"><div class="sl"></div><div class="cpn"></div><div class="big">'+PLAY+'</div><div class="pgb"><i></i></div></div>')
  +'<div class="pc yp"><h1>'+o.t+'</h1><details class="ymeta"><summary>'+o.w+' · '+o.a+' …lainnya</summary><p>'+o.s+'</p></details><div class="chr">'+ph(0,36,'av')+'<div><b>'+o.ch+'</b><div class="ts">1,2 jt subscriber</div></div><button class="sub2" data-sub>Berlangganan</button></div>'
  +'<div class="act ytc"><span data-like>'+TH+'12 rb</span><span data-share>Bagikan</span><span data-share>Remix</span><span data-save>Unduh</span><span data-save>Simpan</span></div>'
  +'<details class="ycm"><summary><b>Komentar</b> <span class="ts">1,2 rb</span><div class="cm" style="margin-bottom:0"><i>'+CM[0][0][0]+'</i><div>'+CM[0][1]+'</div></div></summary>'+cmts()+'</details>'
  +VID.filter(x=>x!=id).concat(['v1']).slice(0,3).map(x=>'<div class="yv" data-go="'+x+'"><div class="vt">'+ph(S[x].th,0)+'<span class="dur">'+S[x].dur+'</span></div><div class="yrw">'+ph(0,36,'av')+'<div><div class="ytt">'+S[x].t+'</div><div class="ts">'+S[x].ch+' · '+S[x].w+' · '+S[x].a+'</div></div></div></div>').join('')+'</div>'}
 function page(id){var k=S[id].k;return k=='wiki'?pWiki():k=='grid'?pGrid(id):k=='yt'?pYt(id):pNews(id)}
-function stopShow(){clearInterval(sh);sh=null}
+function stopShow(){clearInterval(sh);sh=null;var v=$('vdo')||document.querySelector('.pl2 video');if(v)try{v.pause()}catch(e){}}
 function initPage(){var pl=$('pl');if(!pl)return;var n=Math.max(PH.length,6),idx=0,t=0,D=3500,play=false,sl=pl.querySelector('.sl'),cp=pl.querySelector('.cpn'),bar=pl.querySelector('.pgb i'),big=pl.querySelector('.big');
  function show(){var p=PH.length?PH[idx%PH.length]:null;sl.style.cssText=p?'background-image:url('+p.s+')':'background:linear-gradient(160deg,'+GR[idx%6]+')';sl.classList.remove('kb');void sl.offsetWidth;sl.classList.add('kb');cp.textContent=(p&&p.c)||CFG.vcap[idx%CFG.vcap.length]}
  function pause(){play=false;stopShow();big.style.opacity=1}
