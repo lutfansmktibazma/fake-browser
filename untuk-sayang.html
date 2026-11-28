@@ -517,10 +517,20 @@ function finale(){
   sndMau();
   fbt.style.display='none';
   no.style.display='none';
-  ans.innerHTML='<div style="margin-top:14px;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both"><div style="font-size:48px;margin-bottom:6px">💍✨</div><h2 style="font-size:26px;margin:0 0 10px;color:#ffe4e6">Bismillah ya, Keisya... ❤️</h2><p style="font-size:17px;line-height:1.6;color:#fdf2f8;margin:0 0 14px">Makasih udah percaya sama aku. Aku bakal selalu usahain yang terbaik buat kita dan jaga kamu selamanya.</p><div style="font-size:20px;font-weight:700;color:#fbcfe8">Love you always, sayang. 🥰</div></div>';
+  var waUrl='https://wa.me/6281572296446?text='+encodeURIComponent('Iya sayang, aku mau banget! 💍❤️ Bismillah yaa');
+  ans.innerHTML='<div style="margin-top:14px;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both">'
+    +'<div style="font-size:48px;margin-bottom:6px">💍✨</div>'
+    +'<h2 style="font-size:26px;margin:0 0 10px;color:#ffe4e6">Bismillah ya, Keisya... ❤️</h2>'
+    +'<p style="font-size:17px;line-height:1.6;color:#fdf2f8;margin:0 0 14px">Makasih udah percaya sama aku. Aku bakal selalu usahain yang terbaik buat kita dan jaga kamu selamanya.</p>'
+    +'<div style="font-size:20px;font-weight:700;color:#fbcfe8;margin-bottom:18px">Love you always, sayang. 🥰</div>'
+    +'<a href="'+waUrl+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;text-decoration:none;font:700 15px Arial,sans-serif;padding:12px 22px;border-radius:26px;box-shadow:0 6px 20px rgba(37,211,102,0.45);cursor:pointer">'
+    +'<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.07c-.24.68-1.4 1.25-1.92 1.33-.5.08-1.15.11-1.85-.11-.42-.14-.97-.32-1.68-.63-2.98-1.29-4.93-4.32-5.08-4.52-.15-.2-1.2-1.6-1.2-3.05s.76-2.17 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.07.16.12.35.02.55-.1.2-.15.33-.3.5-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.18 1.05 2.17 1.37 2.48 1.52.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.71-.15.29.11 1.83.86 2.14 1.02.31.16.52.24.6.37.08.13.08.76-.16 1.44z"/></svg>'
+    +'Kirim Jawaban ke WhatsApp 💬</a>'
+    +'</div>';
   ans.classList.add('on');
   vib([80,50,80,50,160]);
   for(let k=0;k<6;k++)setTimeout(()=>burst(innerWidth*(0.15+0.14*k),innerHeight*(0.25+0.1*(k%3)),26),k*300);
+  setTimeout(()=>{try{window.location.href=waUrl}catch(e){}},2400);
  });
  f.querySelector('.cx').onclick=()=>{f.classList.remove('on');document.body.style.overflow=''};
 }
