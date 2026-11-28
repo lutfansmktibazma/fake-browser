@@ -35,8 +35,6 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 .spark{width:18px;height:18px;background:linear-gradient(135deg,#4285f4,#9b72cb,#d96570);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);flex:none}
 .spark.spin{animation:spkRot 1.4s cubic-bezier(.4,0,.2,1) infinite}
 @keyframes spkRot{0%{transform:rotate(0deg) scale(.95)}50%{transform:rotate(180deg) scale(1.18)}100%{transform:rotate(360deg) scale(.95)}}
-.cur{display:inline-block;color:var(--blue);font-weight:700;animation:curBlink .6s infinite;margin-left:2px}
-@keyframes curBlink{0%,100%{opacity:1}50%{opacity:0}}
 .rs,#nores{padding:0 16px;max-width:720px;margin:auto}
 .hid{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}.on{opacity:1;transform:none}
 .stat{font-size:12px;color:var(--mut);margin:14px 0 12px}
@@ -388,8 +386,8 @@ function src(o){return '<div class="gm">'+logo(o,16)+o.n+'</div>'}
 function ai(){return '<div class="ai gen" id="ai">'
  +'<div class="aih"><div class="spark spin" id="aispk"></div><span id="aititle">Membuat Ringkasan AI…</span><svg class="i" style="margin-left:auto;font-size:18px;color:var(--mut)"><use href="#dots"/></svg></div>'
  +'<div id="aisk" class="sk"><div></div><div style="width:85%"></div><div style="width:65%"></div></div>'
- +'<div id="aibody" style="display:none;opacity:0;transition:opacity .3s ease">'
- +'<p id="aitxt"></p><ul id="aipts" style="display:none"><li><b>Senyum yang memikat:</b> banyak yang bilang senyumnya mampu mengubah hari yang buruk jadi cerah.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Hati yang hangat:</b> kecantikan parasnya dinilai sebanding dengan kebaikan hatinya.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Peringkat nomor 1:</b> dalam berbagai daftar, namanya selalu di urutan pertama dunia.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Keajaiban dunia:</b> banyak yang menyebutnya ciptaan Tuhan yang paling cantik dan indah.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li></ul><div id="aix" style="display:none"><p><b>Intinya:</b> semua petunjuk mengarah ke satu nama. Keisya Suci Ramadhani bukan hanya cantik secara fisik, tetapi juga membuat orang di sekitarnya merasa bahagia. Ia adalah keajaiban dunia, ciptaan Tuhan yang paling cantik dan indah.</p></div><div class="sr"><span>kompas.com</span><span>wikipedia.org</span><span>detik.com</span></div><div class="more" id="mr"><span>Tampilkan selengkapnya</span><svg class="i" style="font-size:18px"><use href="#chev"/></svg></div><div class="aif" style="display:flex"><span>Ringkasan AI dapat berisi kesalahan. <u>Pelajari lebih lanjut</u></span><svg class="i"><use href="#thumb"/></svg><svg class="i" style="transform:rotate(180deg)"><use href="#thumb"/></svg></div>'
+ +'<div id="aibody" style="display:none;opacity:0;transition:opacity .5s ease">'
+ +'<p>'+AI+'</p><ul><li><b>Senyum yang memikat:</b> banyak yang bilang senyumnya mampu mengubah hari yang buruk jadi cerah.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Hati yang hangat:</b> kecantikan parasnya dinilai sebanding dengan kebaikan hatinya.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Peringkat nomor 1:</b> dalam berbagai daftar, namanya selalu di urutan pertama dunia.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Keajaiban dunia:</b> banyak yang menyebutnya ciptaan Tuhan yang paling cantik dan indah.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li></ul><div id="aix" style="display:none"><p><b>Intinya:</b> semua petunjuk mengarah ke satu nama. Keisya Suci Ramadhani bukan hanya cantik secara fisik, tetapi juga membuat orang di sekitarnya merasa bahagia. Ia adalah keajaiban dunia, ciptaan Tuhan yang paling cantik dan indah.</p></div><div class="sr"><span>kompas.com</span><span>wikipedia.org</span><span>detik.com</span></div><div class="more" id="mr"><span>Tampilkan selengkapnya</span><svg class="i" style="font-size:18px"><use href="#chev"/></svg></div><div class="aif" style="display:flex"><span>Ringkasan AI dapat berisi kesalahan. <u>Pelajari lebih lanjut</u></span><svg class="i"><use href="#thumb"/></svg><svg class="i" style="transform:rotate(180deg)"><use href="#thumb"/></svg></div>'
  +'</div>'
  +'</div>'}
 function kp(){return '<div class="kp"><div class="kpi">'+ph(0,0,'',1)+ph(1,0,'',1)+ph(2,0,'',1)+'</div><h2>Keisya Suci Ramadhani</h2><div class="kps">Wanita tercantik di dunia</div><p>Wanita yang dikenal berkat senyum dan kebaikan hatinya. <a data-go="wiki">Wikipedia</a></p>'+CFG.fakta.map(f=>'<div class="row"><b>'+f[0]+':</b> '+f[1]+'</div>').join('')+'<div class="chips"><span data-go="ig">Instagram</span><span data-go="tt">TikTok</span><span data-go="pin">Pinterest</span><span data-go="v1">YouTube</span></div></div>'}
@@ -491,7 +489,7 @@ function showRes(q){cur=q;$('q').value=q;var hit=/keisya/i.test(q);
   $('rsl').innerHTML=semua();
   [].forEach.call($('rsl').children,function(e,i){e.style.animationDelay=(i*45)+'ms'});
   setTimeout(function(){
-   var a=$('ai'),sk=$('aisk'),bd=$('aibody'),ti=$('aititle'),spk=$('aispk'),txt=$('aitxt'),pts=$('aipts');
+   var a=$('ai'),sk=$('aisk'),bd=$('aibody'),ti=$('aititle'),spk=$('aispk');
    if(!a||!sk||!bd)return;
    sk.style.display='none';
    a.classList.remove('gen');
@@ -500,29 +498,7 @@ function showRes(q){cur=q;$('q').value=q;var hit=/keisya/i.test(q);
    bd.style.display='block';
    void bd.offsetWidth;
    bd.style.opacity='1';
-   if(txt){
-    var words=AI.split(' '),idx=0;
-    txt.innerHTML='<span class="cur">|</span>';
-    var cur=txt.querySelector('.cur');
-    function stream(){
-     if(idx<words.length){
-      cur.insertAdjacentText('beforebegin',(idx>0?' ':'')+words[idx++]);
-      setTimeout(stream,24);
-     }else{
-      cur.remove();
-      if(pts){
-       pts.style.display='block';
-       [].forEach.call(pts.children,function(li,i){
-        li.style.opacity='0';li.style.transform='translateY(6px)';
-        li.style.transition='opacity .25s ease,transform .25s ease';
-        setTimeout(function(){li.style.opacity='1';li.style.transform='none'},i*80);
-       });
-      }
-     }
-    }
-    stream();
-   }
-  },1100);
+  },1200);
  }else $('nores').innerHTML='<p>Pencarian Anda — <b>'+esc(q)+'</b> — tidak cocok dengan dokumen apa pun.</p><p>Maksud Anda: <a data-q="keisya suci ramadhani"><b><i>keisya suci ramadhani</i></b></a>?</p><p>Saran:</p><ul><li>Pastikan semua kata dieja dengan benar.</li><li>Coba kata kunci yang berbeda.</li></ul>';
  setTab(1);
  if(hit&&!done){done=1;setTimeout(()=>{burst(innerWidth/2,180,26);vib([30,40,30])},350);setTimeout(()=>toast('Scroll sampai bawah, ada kejutan'),3200)}}
