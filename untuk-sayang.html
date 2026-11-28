@@ -105,12 +105,13 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 @keyframes rp{0%{box-shadow:0 0 0 0 rgba(26,115,232,.5)}100%{box-shadow:0 0 0 36px rgba(26,115,232,0)}}
 #fin{display:none;position:fixed;inset:0;z-index:120;overflow-x:hidden;overflow-y:auto;color:#fff;background:radial-gradient(circle at 25% 15%,#ff758f,#8e24aa 55%,#1a0524)}
 #fin.on{display:block}
-#fin .w{min-height:100%;max-width:460px;margin:auto;padding:calc(52px + env(safe-area-inset-top,0px)) 24px calc(46px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center;gap:13px;font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;line-height:1.68;text-align:center;position:relative;z-index:125;text-shadow:0 1px 8px rgba(0,0,0,0.35)}
+#fin .w{min-height:100%;max-width:390px;margin:auto;padding:calc(50px + env(safe-area-inset-top,0px)) 20px calc(42px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center;gap:11px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13.5px;line-height:1.75;text-align:center;position:relative;z-index:125;text-shadow:0 1px 8px rgba(0,0,0,0.35)}
 #fin .w>*{margin:0;opacity:0;transform:translateY(12px);transition:opacity .9s cubic-bezier(.2,.8,.3,1),transform .9s cubic-bezier(.2,.8,.3,1)}
 #fin .w>.on{opacity:1;transform:none}
-#fin .q{font-size:19px;font-weight:700;color:#ffe4e6;text-shadow:0 2px 14px rgba(244,63,94,0.4);margin-top:6px}
-#fin .bt{display:flex;gap:14px;justify-content:center;align-items:center;min-height:75px;margin-top:6px}
-#fin button{font:700 15px 'Plus Jakarta Sans',sans-serif;border:0;border-radius:24px;padding:11px 24px;cursor:pointer;user-select:none;outline:0}
+#fin .w>p:first-child{font-size:15px;font-weight:700;color:#ffe4e6;margin-bottom:3px}
+#fin .q{font-size:16px;font-weight:700;color:#ffe4e6;text-shadow:0 2px 14px rgba(244,63,94,0.4);margin-top:10px;line-height:1.55}
+#fin .bt{display:flex;gap:12px;justify-content:center;align-items:center;min-height:52px;margin-top:10px}
+#fin button{font:700 13px 'Plus Jakarta Sans',sans-serif;border:0;border-radius:22px;padding:9px 22px;cursor:pointer;user-select:none;outline:0}
 #fin .ya{background:linear-gradient(135deg,#ff4081,#e91e63);color:#fff;box-shadow:0 6px 22px rgba(233,30,99,0.5);transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
 #fin .no{background:rgba(255,255,255,.2);backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.3);transition:all .35s cubic-bezier(.34,1.56,.64,1);box-shadow:0 4px 14px rgba(0,0,0,0.2)}
 #fin .cx{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:16px;width:38px;height:38px;padding:0;margin:0;border-radius:50%;background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.35);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 4px 16px rgba(0,0,0,0.25);z-index:130;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s}
@@ -134,17 +135,19 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 @keyframes fl1{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-14px)}}
 @keyframes fl2{0%,100%{transform:rotate(7deg) translateY(0)}50%{transform:rotate(4deg) translateY(-14px)}}
 @media(max-width:768px){
- .pol{width:76px;padding:5px 5px 14px;opacity:.78}
- .pol-cap{font-size:11px;margin-top:3px}
- .pol-l1{left:1%;top:5%}
- .pol-l2{left:-3%;top:46%}
- .pol-l3{left:1%;bottom:3%}
- .pol-r1{right:1%;top:4%}
- .pol-r2{right:-3%;top:44%}
- .pol-r3{right:1%;bottom:4%}
- #fin .w{font-size:14px;gap:11px}
- #fin .q{font-size:17px}
- #fin button{font-size:14px;padding:10px 20px}
+ .pol{width:64px;padding:4px 4px 12px;opacity:.72;border-radius:3px}
+ .pol-cap{font-size:9.5px;margin-top:2px}
+ .pol-l1{left:1%;top:6%}
+ .pol-l2{left:-1%;top:45%}
+ .pol-l3{left:1%;bottom:4%}
+ .pol-r1{right:1%;top:5%}
+ .pol-r2{right:-1%;top:43%}
+ .pol-r3{right:1%;bottom:5%}
+ #fin .w{max-width:280px;font-size:12.5px;line-height:1.7;gap:9px;padding:calc(44px + env(safe-area-inset-top,0px)) 12px calc(36px + env(safe-area-inset-bottom,0px))}
+ #fin .w>p:first-child{font-size:13.5px;margin-bottom:2px}
+ #fin .q{font-size:14.5px;margin-top:8px}
+ #fin .bt{min-height:46px;gap:10px;margin-top:8px}
+ #fin button{font-size:12px;padding:8px 18px}
 }
 @media(min-width:700px){#imgv{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:900px){.gh,.mn,.rs,#nores,#imgv,#tabv{max-width:840px}body{font-size:15px}.gh .gl{font-size:30px}}
@@ -537,13 +540,13 @@ function finale(){
   if(bt)bt.style.display='none';
   no.style.display='none';
   var waUrl='https://wa.me/6281572296446?text='+encodeURIComponent('Iya sayang, aku mau banget! 💍❤️ Bismillah yaa');
-  ans.innerHTML='<div style="margin-top:10px;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both">'
-    +'<div style="font-size:42px;margin-bottom:6px">💍✨</div>'
-    +'<h2 style="font-size:22px;margin:0 0 8px;color:#ffe4e6;text-shadow:0 2px 12px rgba(244,63,94,0.5)">Bismillah ya sayang... ❤️</h2>'
-    +'<p style="font-size:14px;line-height:1.6;color:#fff;margin:0 0 12px">Terima kasih sudah memilih aku. Aku janji bakal terus berusaha dan berjuang jadi yang terbaik buat kamu selamanya.</p>'
-    +'<div style="font-size:16px;font-weight:700;color:#ffd1dc;margin-bottom:16px">I love you so much, Keisya! 🥰</div>'
-    +'<a href="'+waUrl+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;text-decoration:none;font:700 14px Arial,sans-serif;padding:11px 20px;border-radius:24px;box-shadow:0 6px 20px rgba(37,211,102,0.45);cursor:pointer">'
-    +'<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.07c-.24.68-1.4 1.25-1.92 1.33-.5.08-1.15.11-1.85-.11-.42-.14-.97-.32-1.68-.63-2.98-1.29-4.93-4.32-5.08-4.52-.15-.2-1.2-1.6-1.2-3.05s.76-2.17 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.07.16.12.35.02.55-.1.2-.15.33-.3.5-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.18 1.05 2.17 1.37 2.48 1.52.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.71-.15.29.11 1.83.86 2.14 1.02.31.16.52.24.6.37.08.13.08.76-.16 1.44z"/></svg>'
+  ans.innerHTML='<div style="margin-top:8px;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both">'
+    +'<div style="font-size:36px;margin-bottom:4px">💍✨</div>'
+    +'<h2 style="font-size:18px;margin:0 0 6px;color:#ffe4e6;text-shadow:0 2px 12px rgba(244,63,94,0.5)">Bismillah ya sayang... ❤️</h2>'
+    +'<p style="font-size:13px;line-height:1.65;color:#fff;margin:0 0 10px">Terima kasih sudah memilih aku. Aku janji bakal terus berusaha dan berjuang jadi yang terbaik buat kamu selamanya.</p>'
+    +'<div style="font-size:14.5px;font-weight:700;color:#ffd1dc;margin-bottom:14px">I love you so much, Keisya! 🥰</div>'
+    +'<a href="'+waUrl+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;text-decoration:none;font:700 13px Arial,sans-serif;padding:9px 18px;border-radius:20px;box-shadow:0 6px 20px rgba(37,211,102,0.45);cursor:pointer">'
+    +'<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.07c-.24.68-1.4 1.25-1.92 1.33-.5.08-1.15.11-1.85-.11-.42-.14-.97-.32-1.68-.63-2.98-1.29-4.93-4.32-5.08-4.52-.15-.2-1.2-1.6-1.2-3.05s.76-2.17 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.07.16.12.35.02.55-.1.2-.15.33-.3.5-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.18 1.05 2.17 1.37 2.48 1.52.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.71-.15.29.11 1.83.86 2.14 1.02.31.16.52.24.6.37.08.13.08.76-.16 1.44z"/></svg>'
     +'Kirim Jawaban ke WhatsApp 💬</a>'
     +'</div>';
   ans.classList.add('on');
