@@ -236,7 +236,39 @@ var CFG={nama:'Keisya',dari:'Aku',
  vcap:['Hai sayang','Ini video kecil untukmu','Setiap foto punya cerita','Terima kasih sudah ada','Aku sayang kamu'],
  surat:['Hai sayang','Halaman ini kubuat cuma untuk bilang satu hal.','Dari semua hasil pencarian di dunia, kamu tetap yang nomor 1 di hatiku.','Terima kasih sudah sabar, hangat, dan jadi rumah untukku.'],
  tanya:'Mau jadi pacarku lagi hari ini, besok, dan seterusnya?'};
-var PH=[]; // foto: {s:'data:image/jpeg;base64,...',c:'keterangan'}
+var PH=[
+  {s:'img/foto-1.jpg',c:''},
+  {s:'img/foto-2.jpg',c:''},
+  {s:'img/foto-3.jpg',c:''},
+  {s:'img/foto-4.jpg',c:''},
+  {s:'img/foto-5.jpg',c:''},
+  {s:'img/foto-6.jpg',c:''},
+  {s:'img/foto-7.jpg',c:''},
+  {s:'img/foto-8.jpg',c:''},
+  {s:'img/foto-9.jpg',c:''},
+  {s:'img/foto-10.jpg',c:''},
+  {s:'img/foto-11.jpg',c:''},
+  {s:'img/foto-12.jpg',c:''},
+  {s:'img/foto-13.jpg',c:''},
+  {s:'img/foto-14.jpg',c:''},
+  {s:'img/foto-15.jpg',c:''},
+  {s:'img/foto-16.jpg',c:''},
+  {s:'img/foto-17.jpg',c:''},
+  {s:'img/foto-18.jpg',c:''},
+  {s:'img/foto-19.jpg',c:''},
+  {s:'img/foto-20.jpg',c:''},
+  {s:'img/foto-21.jpg',c:''},
+  {s:'img/foto-22.jpg',c:''},
+  {s:'img/foto-23.jpg',c:''},
+  {s:'img/foto-24.jpg',c:''},
+  {s:'img/foto-25.jpg',c:''},
+  {s:'img/foto-26.jpg',c:''},
+  {s:'img/foto-27.jpg',c:''},
+  {s:'img/foto-28.jpg',c:''},
+  {s:'img/foto-29.jpg',c:''},
+  {s:'img/foto-30.jpg',c:''},
+  {s:'img/foto-31.jpg',c:''}
+];
 // ================================
 var $=i=>document.getElementById(i),qa=s=>[].slice.call(document.querySelectorAll(s));
 var esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -260,7 +292,7 @@ trb:{k:'news',n:'Tribunnews.com',c:'#1b4b8f',l:'T',u:'https://www.tribunnews.com
 sua:{k:'news',n:'Suara.com',c:'#e0002b',l:'S',u:'https://www.suara.com › lifestyle',t:'Viral! Cara Keisya Suci Ramadhani Membuat Hari Orang Lain Lebih Cerah',a:'3 hari yang lalu',s:'Rahasianya sederhana: <b>senyum tulus</b> dan hati yang hangat.',th:6},
 kjb:{k:'news',n:'Merdeka.com',c:'#d6001c',l:'m',u:'https://www.merdeka.com › gaya-hidup',t:'Daftar Keajaiban Dunia Baru Rilis, Keisya Suci Ramadhani Resmi Masuk Peringkat Teratas',a:'3 jam yang lalu',s:'Para penilai sepakat: <b>Keisya Suci Ramadhani</b> layak disebut <b>keajaiban dunia</b> berkat senyum dan kebaikan hatinya.',th:1},
 mnd:{k:'news',n:'Okezone',c:'#f7941d',l:'o',u:'https://lifestyle.okezone.com › read › 2026',t:'Belum Mandi Saja Sudah Cantik, Netizen Heran Keisya Suci Ramadhani Tak Pernah Gagal Memukau',a:'6 jam yang lalu',s:'Bangun tidur pun tetap <b>cantik alami</b>. Netizen kompak: <b>Keisya</b> memang beda dari yang lain.',th:2},
-hjb:{k:'news',n:'Fimela.com',c:'#e91e63',l:'f',u:'https://www.fimela.com › lifestyle › read',t:'Pakai Hijab, Keisya Suci Ramadhani Tampil Makin Cantik dan Anggun, Netizen: Adem Banget',a:'1 hari yang lalu',s:'Dengan <b>hijab</b>, pesona <b>Keisya Suci Ramadhani</b> terlihat makin teduh dan anggun.',th:3}};
+hjb:{k:'news',n:'Fimela.com',c:'#e91e63',l:'f',u:'https://www.fimela.com › lifestyle › read',t:'Pakai Hijab, Keisya Suci Ramadhani Tampil Makin Cantik dan Anggun, Netizen: Adem Banget',a:'1 hari yang lalu',s:'Dengan <b>hijab</b>, pesona <b>Keisya Suci Ramadhani</b> terlihat makin teduh dan anggun.',th:0}};
 [['v1','Cara Bikin Hari Jadi Cerah: Cukup Lihat Senyum Keisya','3:42','12 jt x ditonton','2 hari yang lalu','Kompilasi senyum paling menggemaskan sepanjang masa. Tonton sampai habis!'],['v2','Kompilasi Tawa Keisya Paling Menggemaskan','5:10','8,4 jt x ditonton','1 minggu yang lalu','Tawa yang bikin siapa pun ikut tersenyum.'],['v3','Tutorial Jatuh Cinta Lagi Setiap Hari','8:21','3,1 jt x ditonton','2 minggu yang lalu','Langkah demi langkah jatuh cinta pada orang yang sama.'],['v4','Di Balik Layar: Kenapa Keisya Selalu Nomor 1','2:58','1,6 jt x ditonton','1 bulan yang lalu','Jawabannya ada di setiap detik video ini.']].forEach((a,k)=>S[a[0]]={k:'yt',n:'YouTube',c:'#f00',l:'▶',u:'https://www.youtube.com › watch',t:a[1],dur:a[2],w:a[3],a:a[4],s:a[5],ch:'Keisya Official',th:k});
 var NEWS=['kmp','kjb','dtk','mnd','cnn','hjb','l6','trb','sua'],VID=['v1','v2','v3','v4'];
 
