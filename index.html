@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>keisya suci ramadhani - Google Penelusuran</title>
+<link rel="icon" id="fav" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23ffffff'/%3E%3Cg transform='translate(8,8)'%3E%3Cpath fill='%23EA4335' d='M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z'/%3E%3Cpath fill='%234285F4' d='M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z'/%3E%3Cpath fill='%23FBBC05' d='M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z'/%3E%3Cpath fill='%2334A853' d='M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z'/%3E%3C/g%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Caveat:wght@600&family=Varela+Round&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--tx:#202124;--tx2:#4d5156;--mut:#70757a;--ln:#dadce0;--link:#1a0dab;--ai:#f0f4f9;--aib:#d3e3fd;--blue:#1a73e8;--sb:#fff;--cap:#f1f3f4;--sh:rgba(32,33,36,.28);padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);box-sizing:border-box;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#202124;--tx:#e8eaed;--tx2:#bdc1c6;--mut:#9aa0a6;--ln:#3c4043;--link:#99c3ff;--ai:#2a2b2f;--aib:#3c4043;--blue:#8ab4f8;--sb:#303134;--cap:#303134}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Arial,Roboto,"Helvetica Neue",sans-serif;font-size:14px;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.gl{font-family:"Varela Round","Product Sans","Google Sans",Arial,sans-serif;letter-spacing:-.04em;display:inline-block;font-weight:400}
+.gl .b{color:#4285f4}.gl .r{color:#ea4335}.gl .y{color:#fbbc05}.gl .g{color:#34a853}
+#top{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);z-index:20}
+.gh{display:flex;align-items:center;gap:12px;padding:10px 16px 0;max-width:720px;margin:auto}
+.gh .gl{font-size:26px}
+.sbx{flex:1;height:44px;border-radius:22px;border:1px solid var(--ln);box-shadow:0 1px 4px rgba(32,33,36,.12);display:flex;align-items:center;padding:0 12px;gap:10px;background:var(--sb);min-width:0;margin:0}
+.sbx input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:var(--tx);font:16px Arial,Roboto,sans-serif;padding:0}
+.sbx svg{font-size:20px;color:var(--mut)}.sbx button{background:none;border:0;padding:0;display:flex;color:var(--mut);font-size:20px}
+.av{width:32px;height:32px;border-radius:50%;background:#7b1fa2;color:#fff;display:grid;place-items:center;font-size:14px;flex:none}
+.mn{display:flex;gap:22px;padding:10px 16px 0;border-bottom:1px solid var(--ln);overflow-x:auto;scrollbar-width:none;font-size:14px;color:var(--tx2);white-space:nowrap;max-width:720px;margin:auto}
+.mn::-webkit-scrollbar{display:none}.mn div{padding:8px 0 9px;cursor:pointer}.mn .a{color:var(--blue);border-bottom:3px solid var(--blue);font-weight:500}
+.spark{width:18px;height:18px;background:linear-gradient(135deg,#4285f4,#9b72cb,#d96570);clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);flex:none}
+.rs,#nores{padding:0 16px;max-width:720px;margin:auto}
+.hid{opacity:0;transform:translateY(6px);transition:opacity .4s,transform .4s}.on{opacity:1;transform:none}
+.stat{font-size:12px;color:var(--mut);margin:14px 0 12px}
+.ai{background:var(--ai);border:1px solid var(--aib);border-radius:20px;padding:16px 16px 12px;margin-bottom:20px}
+.ai.gen{animation:glow 2.4s linear infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 0 1.5px #4285f4,0 0 16px rgba(66,133,244,.45)}33%{box-shadow:0 0 0 1.5px #9b72cb,0 0 16px rgba(155,114,203,.45)}66%{box-shadow:0 0 0 1.5px #d96570,0 0 16px rgba(217,101,112,.45)}}
+.aih{display:flex;align-items:center;gap:8px;font-size:15px;margin-bottom:8px;font-weight:500}
+.sk div{height:12px;border-radius:6px;margin:11px 0;background:linear-gradient(90deg,var(--aib),var(--bg),var(--aib));background-size:200% 100%;animation:shm 1.2s linear infinite}@keyframes shm{to{background-position:-200% 0}}
+.ai p{margin:0 0 8px;font-size:15px;line-height:1.55}.ai ul{margin:0 0 8px;padding-left:18px;font-size:15px;line-height:1.6}
+.lk2{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:var(--bg);border:1px solid var(--aib);vertical-align:-5px;margin-left:6px;color:var(--tx2)}.lk2 svg{font-size:11px}
+.sr{display:flex;gap:6px;flex-wrap:wrap}.sr span{font-size:11px;border:1px solid var(--aib);padding:5px 9px;border-radius:10px;color:var(--tx2);background:var(--bg)}
+.more{margin-top:12px;padding:10px;border-radius:20px;border:1px solid var(--aib);font-size:14px;color:var(--blue);display:flex;justify-content:center;gap:4px;align-items:center;cursor:pointer}
+.aif{display:none;align-items:center;gap:16px;margin-top:14px;font-size:11px;color:var(--mut)}.aif span{flex:1}.aif svg{font-size:18px;cursor:pointer}
+.r{margin-bottom:24px;cursor:pointer}
+.site{display:flex;gap:10px;align-items:center;margin-bottom:6px}
+.sf{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700;flex:none}
+.sn{font-size:14px;line-height:1.25;color:var(--tx)}.su{font-size:12px;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:62vw}
+.site>svg{margin-left:auto;color:var(--mut)}
+.r h3{margin:0 0 4px;font-size:20px;font-weight:400;line-height:1.3;color:var(--link)}
+.r p{margin:0;font-size:14px;line-height:1.58;color:var(--tx2)}.r p b{color:var(--tx)}.dt{color:var(--mut)}
+.imgs{display:flex;gap:8px;overflow-x:auto;margin:4px 0 24px;scrollbar-width:none}
+.imgs div{flex:none;width:112px;height:144px;border-radius:12px;color:#fff;font-size:11px;font-weight:700;padding:8px;display:flex;align-items:flex-end}
+.nw{border:1px solid var(--ln);border-radius:16px;margin-bottom:24px;padding:14px 0}.nw h4{margin:0 16px 12px;font-size:18px;font-weight:400}
+.nc{display:flex;gap:10px;overflow-x:auto;padding:0 14px;scrollbar-width:none}.nc .c{flex:none;width:200px;cursor:pointer}
+.nc .th{height:110px;border-radius:12px;margin-bottom:8px;display:flex;align-items:flex-end;padding:8px;color:#fff;font-size:11px;font-weight:700}
+.nc .s{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx2);margin-bottom:4px}.nc .s i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:9px;font-style:normal;font-weight:700}
+.nc .hl{font-weight:500;font-size:14px;line-height:1.35;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.nc .tm{font-size:12px;color:var(--mut);margin-top:6px}
+.paa{border:1px solid var(--ln);border-radius:12px;margin-bottom:24px}
+.paa h4{margin:0;padding:12px 14px 8px;font-size:17px;font-weight:400}
+.paa details{border-top:1px solid var(--ln);padding:13px 14px;font-size:14px}
+.paa summary{display:flex;justify-content:space-between;list-style:none;cursor:pointer}.paa summary::-webkit-details-marker{display:none}.paa summary::after{content:"⌄";color:var(--mut)}
+.paa details[open] summary::after{content:"⌃"}.paa details p{margin:8px 0 0;color:var(--tx2);line-height:1.5}
+.rel h4{font-weight:400;font-size:17px;margin:0 0 8px}
+.rel .x{background:var(--cap);border-radius:10px;padding:12px;font-size:14px;margin-bottom:6px;display:flex;gap:10px;align-items:center;cursor:pointer}.rel .x svg{color:var(--mut)}
+.pgn{text-align:center;padding:14px 0 calc(30px + env(safe-area-inset-bottom,0px))}.pgn .gl{font-size:28px}
+.pgn .nx{margin:14px auto;height:44px;border-radius:22px;background:var(--cap);display:grid;place-items:center;font-size:15px;max-width:360px}
+.pgn .nm{display:flex;justify-content:center;gap:20px;color:var(--blue);font-size:14px}
+.pgn .ft{margin-top:22px;padding-top:14px;border-top:1px solid var(--ln);font-size:12px;color:var(--mut)}
+#imgv{display:none;grid-template-columns:1fr 1fr;gap:6px;padding:10px 16px;max-width:720px;margin:auto;align-items:start}
+#imgv div{border-radius:12px;color:#fff;font-size:12px;font-weight:700;padding:10px;display:flex;align-items:flex-end}
+#nores{display:none;padding-top:18px;font-size:15px;line-height:1.6;color:var(--tx2)}#nores a{color:var(--link);cursor:pointer}#nores b{color:var(--tx)}
+#pg{display:none}.pbar{height:52px;display:flex;align-items:center;gap:10px;padding:0 16px;color:#fff;font-weight:700;font-size:17px;position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+.pbar button{background:none;border:0;color:#fff;font-size:26px;padding:0;display:flex}
+.pc{max-width:680px;margin:auto;padding:18px 18px calc(40px + env(safe-area-inset-bottom,0px))}
+.pc h1{font:700 26px/1.25 Georgia,serif;margin:0 0 10px}.pc .by{font-size:13px;color:var(--mut);margin-bottom:16px}
+.pc .hero{height:200px;border-radius:12px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:20px;margin-bottom:18px}
+.pc p{font:17px/1.7 Georgia,serif;margin:0 0 16px}
+@media(prefers-reduced-motion:reduce){.hid{transition:none}.ai.gen,.sk div{animation:none}}
+
+.gh{position:relative}
+#sug{display:none;position:absolute;left:10px;right:10px;top:calc(100% + 2px);background:var(--sb);border:1px solid var(--ln);border-radius:0 0 22px 22px;box-shadow:0 6px 16px rgba(32,33,36,.2);padding:6px 0;z-index:40}
+#sug div{display:flex;gap:12px;align-items:center;padding:10px 16px;font-size:15px;cursor:pointer}
+#sug div:hover{background:var(--cap)}#sug svg{font-size:16px;color:var(--mut)}
+.sbx{transition:box-shadow .2s}.sbx:focus-within{box-shadow:0 1px 6px rgba(32,33,36,.28)}
+.mn div:hover{color:var(--tx)}.r:hover h3,.paa summary:hover,.tc:hover .tt{text-decoration:underline}
+.nc .c,.imgs div,#imgv div,.rel .x,.more,.nx{transition:transform .2s,background .2s}
+.nc .c:hover,.imgs div:hover,#imgv div:hover{transform:translateY(-3px)}
+.rel .x:hover,.more:hover{background:var(--aib)}
+.rel .x:active,.more:active,.nx:active,.nc .c:active{transform:scale(.97)}
+.nx{cursor:pointer}.pulse{animation:pl 1.6s ease-in-out infinite}@keyframes pl{50%{box-shadow:0 0 0 8px rgba(26,115,232,.18);color:var(--blue)}}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,20px);background:#323232;color:#fff;padding:12px 18px;border-radius:24px;font-size:14px;max-width:88vw;text-align:center;opacity:0;pointer-events:none;transition:.3s;z-index:200}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.hp{position:fixed;z-index:300;pointer-events:none;font-size:22px;will-change:transform}
+#tabv{display:none;padding:14px 16px 40px;max-width:720px;margin:auto}
+.tc{display:flex;gap:12px;align-items:center;padding:10px 0;cursor:pointer}
+.th2{width:112px;height:72px;border-radius:12px;display:grid;place-items:center;color:#fff;font-size:26px;flex:none}
+.tt{font-size:16px;line-height:1.35;color:var(--link)}.ts{font-size:12px;color:var(--mut);margin-top:4px}
+.map{height:240px;border-radius:16px;position:relative;overflow:hidden;margin-bottom:8px;border:1px solid var(--ln);background-color:var(--cap);background-image:linear-gradient(90deg,rgba(128,128,128,.25) 6px,transparent 6px),linear-gradient(rgba(128,128,128,.25) 6px,transparent 6px);background-size:90px 90px}
+.pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);font-size:34px;text-align:center;animation:bn 1.2s ease-in-out infinite}
+.pin span{display:block;font-size:12px;background:var(--bg);color:var(--tx);padding:4px 8px;border-radius:8px;box-shadow:0 1px 4px var(--sh);white-space:nowrap}
+@keyframes bn{50%{transform:translate(-50%,-112%)}}
+#imgv label{grid-column:1/-1;justify-self:start;border:1px solid var(--ln);border-radius:18px;padding:8px 14px;font-size:13px;color:var(--blue);cursor:pointer;display:block}
+#imgv div{background-size:cover;background-position:center;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+#mc{display:none;position:fixed;inset:0;z-index:150;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;gap:24px;font-size:20px}
+#mc.on{display:flex}#mc .mi{width:84px;height:84px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:34px;animation:rp 1.2s infinite}
+@keyframes rp{0%{box-shadow:0 0 0 0 rgba(26,115,232,.5)}100%{box-shadow:0 0 0 36px rgba(26,115,232,0)}}
+#fin{display:none;position:fixed;inset:0;z-index:120;overflow-x:hidden;overflow-y:auto;color:#fff;background:radial-gradient(circle at 25% 15%,#ff758f,#8e24aa 55%,#1a0524)}
+#fin.on{display:block}
+#fin .w{min-height:100%;max-width:390px;margin:auto;padding:calc(50px + env(safe-area-inset-top,0px)) 20px calc(42px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center;gap:11px;font-family:'Plus Jakarta Sans',sans-serif;font-size:13.5px;line-height:1.75;text-align:center;position:relative;z-index:125;text-shadow:0 1px 8px rgba(0,0,0,0.35)}
+#fin .w>*{margin:0;opacity:0;transform:translateY(12px);transition:opacity .9s cubic-bezier(.2,.8,.3,1),transform .9s cubic-bezier(.2,.8,.3,1)}
+#fin .w>.on{opacity:1;transform:none}
+#fin .w>p:first-child{font-size:15px;font-weight:700;color:#ffe4e6;margin-bottom:3px}
+#fin .q{font-size:16px;font-weight:700;color:#ffe4e6;text-shadow:0 2px 14px rgba(244,63,94,0.4);margin-top:10px;line-height:1.55}
+#fin .bt{display:flex;gap:12px;justify-content:center;align-items:center;min-height:52px;margin-top:10px}
+#fin button{font:700 13px 'Plus Jakarta Sans',sans-serif;border:0;border-radius:22px;padding:9px 22px;cursor:pointer;user-select:none;outline:0}
+#fin .ya{background:linear-gradient(135deg,#ff4081,#e91e63);color:#fff;box-shadow:0 6px 22px rgba(233,30,99,0.5);transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+#fin .no{background:rgba(255,255,255,.2);backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.3);transition:all .35s cubic-bezier(.34,1.56,.64,1);box-shadow:0 4px 14px rgba(0,0,0,0.2)}
+#fin .cx{position:fixed;top:calc(14px + env(safe-area-inset-top,0px));right:16px;width:38px;height:38px;padding:0;margin:0;border-radius:50%;background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.35);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 4px 16px rgba(0,0,0,0.25);z-index:130;transition:transform .2s cubic-bezier(.34,1.56,.64,1),background .2s}
+#fin .cx:hover{background:rgba(255,255,255,0.32);transform:scale(1.08)}
+#fin .cx:active{transform:scale(0.92)}
+#fin .cx svg{width:18px;height:18px;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;display:block}
+.puff{position:fixed;pointer-events:none;z-index:1000;font-size:24px;animation:pff .6s ease-out forwards}@keyframes pff{0%{transform:scale(.5) translate(-50%,-50%);opacity:1}100%{transform:scale(1.4) translate(-50%,-120%);opacity:0}}
+.popIn{animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both}@keyframes popIn{from{opacity:0;transform:scale(.75)}to{opacity:1;transform:scale(1)}}
+
+/* Floating Polaroids */
+.pols{position:fixed;inset:0;pointer-events:none;z-index:122;overflow:hidden}
+.pol{position:absolute;background:#fff;padding:8px 8px 22px;border-radius:4px;box-shadow:0 12px 28px rgba(0,0,0,0.38);width:115px;will-change:transform}
+.pol img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:2px;display:block}
+.pol-cap{font-family:'Caveat',cursive;font-size:15px;color:#333;text-align:center;margin-top:6px;line-height:1}
+.pol-l1{left:3%;top:10%;animation:fl1 5s ease-in-out infinite}
+.pol-l2{left:2%;top:42%;animation:fl2 5.6s ease-in-out infinite .6s}
+.pol-l3{left:4%;bottom:8%;animation:fl1 5.2s ease-in-out infinite 1.2s}
+.pol-r1{right:3%;top:8%;animation:fl2 5.4s ease-in-out infinite .4s}
+.pol-r2{right:2%;top:40%;animation:fl1 5.8s ease-in-out infinite 1s}
+.pol-r3{right:4%;bottom:10%;animation:fl2 5.1s ease-in-out infinite 1.5s}
+@keyframes fl1{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-14px)}}
+@keyframes fl2{0%,100%{transform:rotate(7deg) translateY(0)}50%{transform:rotate(4deg) translateY(-14px)}}
+@media(max-width:768px){
+ .pol{width:64px;padding:4px 4px 12px;opacity:.72;border-radius:3px}
+ .pol-cap{font-size:9.5px;margin-top:2px}
+ .pol-l1{left:1%;top:6%}
+ .pol-l2{left:-1%;top:45%}
+ .pol-l3{left:1%;bottom:4%}
+ .pol-r1{right:1%;top:5%}
+ .pol-r2{right:-1%;top:43%}
+ .pol-r3{right:1%;bottom:5%}
+ #fin .w{max-width:280px;font-size:12.5px;line-height:1.7;gap:9px;padding:calc(44px + env(safe-area-inset-top,0px)) 12px calc(36px + env(safe-area-inset-bottom,0px))}
+ #fin .w>p:first-child{font-size:13.5px;margin-bottom:2px}
+ #fin .q{font-size:14.5px;margin-top:8px}
+ #fin .bt{min-height:46px;gap:10px;margin-top:8px}
+ #fin button{font-size:12px;padding:8px 18px}
+}
+@media(min-width:700px){#imgv{grid-template-columns:repeat(4,1fr)}}
+@media(min-width:900px){.gh,.mn,.rs,#nores,#imgv,#tabv{max-width:840px}body{font-size:15px}.gh .gl{font-size:30px}}
+@media(prefers-reduced-motion:reduce){.pulse,.pin,#mc .mi{animation:none}}
+
+.rs>*,#tabv>*{animation:fi .35s ease both}@keyframes fi{from{opacity:0;transform:translateY(6px)}}
+.ph{background-size:cover;background-position:center;border-radius:12px;display:grid;place-items:center;color:rgba(255,255,255,.75);font-size:26px;cursor:pointer;position:relative;overflow:hidden}
+.ph b{font-weight:700}.ph.sm{width:88px;flex:none;border-radius:8px}.ph.av{border-radius:50%;flex:none}.ph.sq{aspect-ratio:1;border-radius:0}
+.rw{display:flex;gap:12px;align-items:flex-start}.rw>div:first-child{flex:1;min-width:0}
+.gs,.kp{border:1px solid var(--ln);border-radius:16px;padding:14px;margin-bottom:24px}
+.gsh{font-size:18px;margin:0 0 10px}.kp h2{font-size:22px;font-weight:400;margin:12px 0 2px}
+.kpi{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:3px;border-radius:12px;overflow:hidden;height:196px}.kpi .ph{border-radius:0}.kpi .ph:first-child{grid-row:1/3}
+.kps{color:var(--mut);font-size:14px}.kp p{font-size:14px;line-height:1.55;margin:10px 0}.kp a,.link{color:var(--link);cursor:pointer}.kp .row{margin:4px 0;font-size:14px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.chips span,.ch,.pill{border:1px solid var(--ln);border-radius:16px;padding:7px 14px;font-size:14px;cursor:pointer;white-space:nowrap}
+.chips span:hover,.ch:hover,.pill:hover{background:var(--cap)}.ch.on{background:var(--blue);color:#fff;border-color:var(--blue)}.pill{display:block;text-align:center;margin-top:12px;border-radius:20px;padding:10px}
+.chs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin-bottom:12px}
+.mas{column-count:2;column-gap:8px}@media(min-width:700px){.mas{column-count:3}}@media(min-width:900px){.mas{column-count:4}}
+.gi{break-inside:avoid;margin-bottom:14px}.gi .ph,.top .ph{margin-bottom:6px}
+.gm{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--tx2);margin:4px 0}.gm i,.nc .s i{width:16px;height:16px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:9px;font-style:normal;font-weight:700;flex:none}
+.gtt{font-size:13px;line-height:1.35}
+.vt{position:relative}.dur{position:absolute;right:8px;bottom:8px;background:rgba(0,0,0,.8);color:#fff;font-size:12px;font-weight:700;padding:2px 6px;border-radius:4px}
+.vt .pl{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;display:grid;place-items:center;font-size:16px}
+.vr,.nr,.top{cursor:pointer;margin-bottom:22px}.vd{font-size:14px;color:var(--tx2);line-height:1.5;margin-top:4px}.vr .tt{margin-top:8px}
+.nr{display:flex;gap:12px;align-items:flex-start}.nr>div:first-child{flex:1}.nt{font-size:16px;line-height:1.35;font-weight:500}.top .nt{font-size:20px}
+.nw2 h1{font:700 22px/1.3 Arial,sans-serif!important}.nw2 p{font:16px/1.7 Arial,sans-serif!important}
+.crumb{font-size:12px;color:var(--mut);margin-bottom:8px}.cap{font-size:12px;color:var(--mut);margin:6px 0 16px}
+.act{display:flex;gap:10px;margin:0 0 14px;flex-wrap:wrap}.act span{border:1px solid var(--ln);border-radius:18px;padding:7px 14px;font-size:13px;cursor:pointer;user-select:none}.act span.on{background:var(--aib);color:var(--blue)}
+.bc{background:var(--cap);border-left:4px solid var(--blue);padding:10px 12px;font-size:14px;line-height:1.6;margin:14px 0;border-radius:4px}.bc a{color:var(--link);cursor:pointer;display:block}
+.cm{display:flex;gap:10px;margin:12px 0;font-size:14px;line-height:1.45}.cm i{width:32px;height:32px;border-radius:50%;background:var(--aib);display:grid;place-items:center;font-style:normal;font-weight:700;flex:none}.cm small{color:var(--mut);margin-left:6px}
+.wk h1{font:400 28px/1.2 Georgia,serif!important;border-bottom:1px solid var(--ln);padding-bottom:6px}.wk .sub{font-size:13px;color:var(--mut);margin-bottom:12px}
+.wk p,.wk li{font:15px/1.65 Arial,sans-serif!important}.wk a,.wk sup{color:var(--link)}
+.ib{border:1px solid var(--ln);background:var(--cap);border-collapse:collapse;width:100%;font-size:14px;margin:0 0 16px}.ib td,.ib th{padding:6px 10px;vertical-align:top;text-align:left}.ib th{width:34%}.ib caption{font-weight:700;padding:8px;background:var(--aib)}
+.wk details{border-bottom:1px solid var(--ln)}.wk summary{font:400 21px Georgia,serif;padding:12px 0;cursor:pointer}.wk details p{margin:0 0 12px}.wk .ft{font-size:12px;color:var(--mut);margin-top:20px}
+.pbar.nb{background:var(--bg);color:var(--tx)}.pbar.nb button{color:var(--tx)}.pin svg{display:block;margin:0 auto}.pbar.wb,.pbar.gb{background:var(--bg);color:var(--tx);border-bottom:1px solid var(--ln)}.pbar.wb{font:400 20px Georgia,serif}.pbar.wb button,.pbar.gb button{color:var(--tx)}
+.gp .top2{display:flex;align-items:center;gap:20px}.gp .st{display:flex;flex:1;justify-content:space-around;text-align:center;font-size:13px}.gp .st b{display:block;font-size:17px}
+.gp .bio{font-size:14px;line-height:1.5;margin:12px 0}.bts{display:flex;gap:8px}.bts button{flex:1;border:0;border-radius:8px;padding:9px;font-weight:700;background:var(--cap);color:var(--tx);cursor:pointer;font-size:14px}.bts .fl{background:#0095f6;color:#fff}.bts .fl.on{background:var(--cap);color:var(--tx)}
+.hlr{display:flex;gap:16px;margin:16px 0;overflow-x:auto;scrollbar-width:none}.hlr div{text-align:center;font-size:12px;flex:none}.hlr .ph{margin-bottom:4px;border:2px solid var(--ln)}.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.yb{height:52px;display:flex;align-items:center;gap:10px;padding:0 12px}.yb button{background:none;border:0;font-size:26px;color:var(--tx);padding:0 6px}.yl{font-weight:700;font-size:18px;letter-spacing:-.04em}
+.pl2{position:relative;aspect-ratio:16/9;background:#000;overflow:hidden;max-width:960px;margin:auto;cursor:pointer}
+.sl{position:absolute;inset:0;background-size:cover;background-position:center}.sl.kb{animation:kb 4s ease-out both}@keyframes kb{from{transform:scale(1)}to{transform:scale(1.12)}}
+.cpn{position:absolute;left:0;right:0;bottom:22px;text-align:center;color:#fff;font:700 clamp(14px,3.4vw,22px) Arial,sans-serif;text-shadow:0 1px 6px #000;padding:0 14px}
+.big{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:rgba(0,0,0,.65);color:#fff;display:grid;place-items:center;font-size:26px;transition:opacity .2s}
+.pgb{position:absolute;left:0;right:0;bottom:0;height:4px;background:rgba(255,255,255,.3)}.pgb i{display:block;height:100%;width:0;background:#f00}
+.yp h1{font:600 18px/1.35 Arial,sans-serif!important}.chr{display:flex;align-items:center;gap:10px;margin:12px 0}.chr>div{flex:1}
+.sub2{border:0;border-radius:18px;background:var(--tx);color:var(--bg);padding:9px 16px;font-weight:700;cursor:pointer}.sub2.on{background:var(--cap);color:var(--tx)}
+.desc{background:var(--cap);border-radius:12px;padding:12px;font-size:14px;line-height:1.5;margin:12px 0}.yp h4{margin:18px 0 6px;font-size:16px}
+#lb{display:none;position:fixed;inset:0;z-index:130;background:#000;color:#fff;flex-direction:column}#lb.on{display:flex}
+.lbt{display:flex;align-items:center;justify-content:space-between;padding:calc(8px + env(safe-area-inset-top,0px)) 8px 8px}.lbt button,.nv{background:none;border:0;color:#fff;font-size:24px;padding:8px 14px;cursor:pointer}
+.lbm{flex:1;display:flex;align-items:center;min-height:0}#lbi{flex:1;height:100%;background-size:contain;background-position:center;background-repeat:no-repeat}
+#lbc{padding:12px 16px calc(18px + env(safe-area-inset-bottom,0px));font-size:15px}#lbc .ts{color:#aaa}
+#pick{position:fixed;right:14px;bottom:14px;z-index:90;background:var(--blue);color:#fff;border-radius:22px;padding:12px 18px;font-weight:700;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.rs>*,#tabv>*,.sl.kb{animation:none}}
+
+.nh{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;display:flex;align-items:center;gap:12px;height:52px;padding:0 12px}
+.nh button{background:none;border:0;color:inherit;font-size:26px;padding:0 4px}.nh .lgw{display:flex;align-items:center;gap:8px;flex:1;font-size:19px}.nh .mb{font-size:22px}
+.nn{display:flex;gap:18px;overflow-x:auto;scrollbar-width:none;padding:11px 14px;font-size:14px;white-space:nowrap}
+.na{padding-top:14px}.na .cat{font-size:12px;font-weight:700;margin-bottom:6px;letter-spacing:.04em}
+.na h1{font:700 24px/1.3 Arial,sans-serif!important;margin:0 0 10px}.na .meta{font-size:12px;color:var(--mut);line-height:1.6}
+.shr{display:flex;align-items:center;gap:8px;margin:12px 0;font-size:13px;color:var(--tx2)}.shr i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff;font:700 14px Arial,sans-serif;font-style:normal;cursor:pointer}.shr i svg{font-size:15px}
+.hero{margin:0 -18px 16px}.hero .ph{aspect-ratio:16/10;border-radius:0}.hero .cap{padding:6px 18px 0;font-style:italic}
+.na p{font:16px/1.75 Arial,sans-serif!important}
+.bc2{border-left:4px solid;background:var(--cap);padding:10px 12px;margin:14px 0;font-size:15px;line-height:1.5}.bc2 a{color:var(--link);font-weight:700;cursor:pointer}
+.tops{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:18px 0;font-size:13px}.tops span{border:1px solid var(--ln);border-radius:14px;padding:5px 11px;cursor:pointer}
+.sec{font-size:17px;margin:26px 0 14px;padding-bottom:8px;border-bottom:3px solid var(--ln)}
+.nf{margin:30px -18px -40px;padding:22px 18px calc(30px + env(safe-area-inset-bottom,0px));background:#222;color:#bbb;font-size:12px;line-height:1.8}.nf b{color:#fff;font-size:16px}
+.mh{display:flex;align-items:center;gap:10px;height:52px;padding:0 12px;border-bottom:1px solid var(--ln);background:var(--bg);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}.mh button{background:none;border:0;font-size:26px;color:var(--tx);padding:0 4px}
+.wl{display:flex;align-items:center;gap:8px;flex:1}.wl span{display:flex;flex-direction:column;line-height:1.1}.wl b{font:400 20px Georgia,serif}.wl small{font-size:9px;color:var(--mut)}
+.wt{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;border-bottom:1px solid var(--ln);margin-bottom:8px}.wt h1{border:0!important;margin:0!important;padding:0 0 6px!important}
+.wi{display:flex;gap:14px;color:var(--mut);font-size:15px;padding-top:8px}.hat{font-size:13px;font-style:italic;margin:6px 0 12px;color:var(--tx2)}.hat a{font-style:normal}
+.ibh{background:var(--aib);text-align:center!important;font-size:16px}.ib .cap{text-align:center;padding:6px 0 0;font-style:normal}
+.wk summary{list-style:none}.wk summary::-webkit-details-marker{display:none}.wk summary::after{content:"⌄";float:right;color:var(--mut)}.wk details[open] summary::after{content:"⌃"}
+.cats{border:1px solid var(--ln);background:var(--cap);padding:8px 10px;font-size:13px;margin-top:18px}.cats a,.rf a{color:var(--link);cursor:pointer}
+.wf{background:var(--cap);margin:24px -18px -40px;padding:18px;font-size:12px;color:var(--tx2);line-height:1.8}
+.ig .ring{padding:3px;border-radius:50%;background:linear-gradient(45deg,#fdc468,#f5603a,#d6249f,#4f5bd5);flex:none}.ig .ring .ph{border:3px solid var(--bg)}
+.ig .gr{color:var(--mut);font-size:14px}.ig .lk{color:#00376b}.bts .sq{flex:none;width:38px;display:grid;place-items:center}
+.tabs3{display:flex;border-top:1px solid var(--ln);margin:14px -18px 0}.tabs3 span{flex:1;display:grid;place-items:center;padding:11px 0;color:var(--mut);border-top:1px solid transparent;margin-top:-1px}.tabs3 .on{color:var(--tx);border-color:var(--tx)}
+.ig .g3,.tk .g3{margin:0 -18px;gap:1px}.tile{position:relative;aspect-ratio:3/4}.tile .ph{position:absolute;inset:0;border-radius:0}.ov{position:absolute;right:6px;top:6px;color:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5));display:flex}
+.vw{position:absolute;left:6px;bottom:6px;color:#fff;font:700 13px Arial,sans-serif;display:flex;align-items:center;gap:3px;text-shadow:0 1px 3px rgba(0,0,0,.6)}
+.bnav{position:fixed;left:0;right:0;bottom:0;height:calc(50px + env(safe-area-inset-bottom,0px));padding-bottom:env(safe-area-inset-bottom,0px);background:var(--bg);border-top:1px solid var(--ln);display:flex;justify-content:space-around;align-items:center;z-index:25;color:var(--tx)}
+.ig{padding-bottom:calc(70px + env(safe-area-inset-bottom,0px))!important}
+.ctr{text-align:center}.ctr .un{display:block;font-size:17px;margin:10px 0 2px}.cst{display:flex;justify-content:center;gap:22px;margin:12px 0;font-size:13px;color:var(--mut)}.cst b{display:block;color:var(--tx);font-size:17px}
+.ctr .bio{margin:12px 0}.tkf{background:#fe2c55;color:#fff;border:0;border-radius:4px;padding:11px 44px;font:700 15px Arial,sans-serif;cursor:pointer}.tkf.on,.pnf.on{background:var(--cap);color:var(--tx)}
+.pnf,.pns{border:0;border-radius:24px;padding:12px 18px;font:700 16px Arial,sans-serif;cursor:pointer;margin:0 4px}.pnf{background:#e60023;color:#fff}.pns{background:var(--cap);color:var(--tx)}
+.pins{flex:1;background:var(--cap);border-radius:24px;padding:9px 16px;font-size:15px;color:var(--mut);font-weight:400}.ctr h1{font:700 28px Arial,sans-serif!important;margin:12px 0 2px}
+.yh{height:52px;display:flex;align-items:center;gap:8px;padding:0 12px;background:var(--bg)}.yh button{background:none;border:0;font-size:26px;color:var(--tx);padding:0 6px}.yh .yl{flex:1}.yr{display:flex;align-items:center;gap:16px}.yr svg{font-size:22px}.yav{width:28px;height:28px;border-radius:50%;background:#7b1fa2;color:#fff;display:grid;place-items:center;font-size:13px}
+.ymeta summary{font-size:12px;color:var(--mut);cursor:pointer;list-style:none}.ymeta summary::-webkit-details-marker{display:none}.ymeta p{font:14px/1.5 Arial,sans-serif!important;margin:8px 0!important;background:var(--cap);padding:10px;border-radius:10px}
+.act.ytc{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.ytc span{background:var(--cap);border:0;font-weight:500;white-space:nowrap}
+.ycm{background:var(--cap);border-radius:12px;padding:12px;margin:12px 0}.ycm summary{cursor:pointer;list-style:none;font-size:14px}.ycm summary::-webkit-details-marker{display:none}
+.yv{margin:0 -18px 20px;cursor:pointer}.yv .vt .ph{aspect-ratio:16/9;border-radius:0}.yrw{display:flex;gap:12px;padding:10px 12px 0}.ytt{font-size:15px;line-height:1.35;font-weight:500}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></symbol>
+<symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+<symbol id="lens" viewBox="0 0 24 24"><rect x="3" y="6.5" width="18" height="13" rx="3"/><circle cx="12" cy="13" r="3.5"/><path d="M8.5 6.5l1.5-2.5h4l1.5 2.5"/></symbol>
+<symbol id="x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="dots" viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.3" fill="currentColor"/><circle cx="12" cy="12" r="1.3" fill="currentColor"/><circle cx="12" cy="19" r="1.3" fill="currentColor"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+<symbol id="link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+<symbol id="thumb" viewBox="0 0 24 24"><path d="M7 11v9H4v-9h3zM7 11l4-8c1.5 0 2.5 1 2 3l-.7 3H19a2 2 0 0 1 2 2.3l-1 6A2 2 0 0 1 18 20H7"/></symbol>
+</defs></svg>
+
+<div id="top">
+  <div class="gh">
+    <span class="gl" id="logo"><span class="b">G</span><span class="r">o</span><span class="y">o</span><span class="b">g</span><span class="g">l</span><span class="r">e</span></span>
+    <form class="sbx" id="f" autocomplete="off"><svg class="i"><use href="#search"/></svg><input id="q" type="search" enterkeyhint="search" autocapitalize="off" autocorrect="off" spellcheck="false" value="" aria-label="Telusuri"><button type="button" id="cl" aria-label="Hapus"><svg class="i"><use href="#x"/></svg></button><svg class="i" data-act="mic" style="cursor:pointer"><use href="#mic"/></svg><svg class="i" data-act="lens" style="cursor:pointer"><use href="#lens"/></svg></form><div id="sug"></div>
+    <div class="av">K</div>
+  </div>
+  <div class="mn" id="mn"><div><span class="spark" style="display:inline-block;width:13px;height:13px;vertical-align:-1px;margin-right:5px"></span>Mode AI</div><div class="a">Semua</div><div>Gambar</div><div>Video</div><div>Berita</div><div>Belanja</div><div>Peta</div><div>Buku</div></div>
+</div>
+
+<main id="res">
+  <div id="nores"></div>
+  <div id="tabv"></div>
+  <div class="rs" id="rsl"></div>
+</main>
+<div id="pg"></div>
+<script>
+(function(){
+// ====== EDIT / ISI DI SINI ======
+var CFG={nama:'Keisya',dari:'Aku',
+ fakta:[['Lahir','Tanggal lahirnya di sini'],['Julukan','Nomor 1 di dunia'],['Pasangan','Pacarnya yang paling beruntung'],['Dikenal karena','Senyum dan hati yang hangat'],['Domisili','Metro Royal Garden, Cilegon, Banten, dan di hatiku']],
+ vcap:['Hai sayang','Ini video kecil untukmu','Setiap foto punya cerita','Terima kasih sudah ada','Aku sayang kamu'],
+ surat:['Hai Keisya sayang... ❤️','Halaman ini kubuat khusus buat kamu, untuk ngingetin betapa berharganya kamu di hidup aku.','Dari miliaran orang di dunia, kamu satu-satunya yang selalu berhasil bikin aku jatuh cinta setiap hari.','Aku sayang banget sama kamu... Sabar dan tunggu aku ya, sampai waktunya tiba.'],
+ tanya:'Kamu mau kan jadi istri aku nanti? 💍❤️'};
+var PH=[
+  {s:'img/foto-1.jpg',c:''},
+  {s:'img/foto-2.jpg',c:''},
+  {s:'img/foto-3.jpg',c:''},
+  {s:'img/foto-4.jpg',c:''},
+  {s:'img/foto-5.jpg',c:''},
+  {s:'img/foto-6.jpg',c:''},
+  {s:'img/foto-7.jpg',c:''},
+  {s:'img/foto-8.jpg',c:''},
+  {s:'img/foto-9.jpg',c:''},
+  {s:'img/foto-10.jpg',c:''},
+  {s:'img/foto-11.jpg',c:''},
+  {s:'img/foto-12.jpg',c:''},
+  {s:'img/foto-13.jpg',c:''},
+  {s:'img/foto-14.jpg',c:''},
+  {s:'img/foto-15.jpg',c:''},
+  {s:'img/foto-16.jpg',c:''},
+  {s:'img/foto-17.jpg',c:''},
+  {s:'img/foto-18.jpg',c:''},
+  {s:'img/foto-19.jpg',c:''},
+  {s:'img/foto-20.jpg',c:''},
+  {s:'img/foto-21.jpg',c:''},
+  {s:'img/foto-22.jpg',c:''},
+  {s:'img/foto-23.jpg',c:''},
+  {s:'img/foto-24.jpg',c:''},
+  {s:'img/foto-25.jpg',c:''},
+  {s:'img/foto-26.jpg',c:''},
+  {s:'img/foto-27.jpg',c:''},
+  {s:'img/foto-28.jpg',c:''},
+  {s:'img/foto-29.jpg',c:''},
+  {s:'img/foto-30.jpg',c:''},
+  {s:'img/foto-31.jpg',c:''},
+  {s:'img/foto-32.jpg',c:''},
+  {s:'img/foto-33.jpg',c:''},
+  {s:'img/foto-34.jpg',c:''},
+  {s:'img/foto-35.jpg',c:''},
+  {s:'img/foto-36.jpg',c:''},
+  {s:'img/foto-37.jpg',c:''},
+  {s:'img/foto-38.jpg',c:''},
+  {s:'img/foto-39.jpg',c:''}
+];
+// ================================
+var $=i=>document.getElementById(i),qa=s=>[].slice.call(document.querySelectorAll(s));
+var esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+var cur='keisya suci ramadhani',y=0,imgOff=0,done=0,sh=null,lbI=0,cancel=false;
+var RM=matchMedia('(prefers-reduced-motion:reduce)').matches;
+var GR=['#f48fb1,#ad1457','#90caf9,#1565c0','#ffcc80,#ef6c00','#ce93d8,#6a1b9a','#a5d6a7,#2e7d32','#80deea,#00838f'];
+var CAPS=['Senyum manis','Cantik alami','Pesona sejati','Nomor 1','Anggun','Ceria','Memukau','Juara dunia'];
+var AI='Keisya Suci Ramadhani disebut-sebut sebagai wanita tercantik di dunia dan gadis tercantik nomor 1. Berdasarkan sejumlah sumber, ada beberapa alasan utamanya:';
+var P=['Siapa wanita tercantik di dunia? Setelah menghitung jutaan suara dari seluruh penjuru, jawabannya ternyata sama: Keisya Suci Ramadhani.','Senyumnya disebut mampu mengubah suasana seketika, sementara kebaikan hatinya membuat siapa pun merasa nyaman di dekatnya.','Tidak ada nama lain yang mampu menyaingi. Para juri pun sepakat: peringkat pertama dunia sudah final dan tidak bisa diganggu gugat.'];
+var CM=[['Dinda','Senyumnya memang paling cerah','2 hari lalu'],['Rizky','Setuju, nomor 1 tidak ada lawan','1 hari lalu'],['Sari','Cantik luar dalam, titik','5 jam lalu']];
+var S={
+wiki:{k:'wiki',n:'Wikipedia',c:'#fff',tc:'#000',l:'W',u:'https://id.wikipedia.org › wiki › Keisya_Suci_Ramadhani',t:'Keisya Suci Ramadhani - Wikipedia bahasa Indonesia, ensiklopedia bebas',a:'',s:'<b>Keisya Suci Ramadhani</b> adalah seorang wanita yang dikenal luas sebagai <b>wanita tercantik di dunia</b> berkat senyum dan kebaikan hatinya.'},
+ig:{k:'grid',n:'Instagram',c:'#d6249f',l:'I',u:'https://www.instagram.com › keisya.sr',t:'Keisya Suci Ramadhani (@keisya.sr) • Foto dan video Instagram',a:'',s:'1,2 jt pengikut · 482 mengikuti · 1.024 kiriman - Lihat foto dan video Instagram dari <b>Keisya Suci Ramadhani</b>.',th:0},
+tt:{k:'grid',n:'TikTok',c:'#111',l:'♪',u:'https://www.tiktok.com › @keisya.sr',t:'Keisya Suci Ramadhani (@keisya.sr) di TikTok | 3,4 jt Suka',a:'',s:'3,4 jt suka. Tonton video terbaru dari <b>Keisya Suci Ramadhani</b> yang bikin hari jadi cerah.'},
+pin:{k:'grid',n:'Pinterest',c:'#e60023',l:'P',u:'https://id.pinterest.com › keisyasr',t:'Keisya Suci Ramadhani - Pinterest',a:'',s:'Temukan ide dan inspirasi tentang <b>Keisya Suci Ramadhani</b>, wanita tercantik nomor 1.'},
+kmp:{k:'news',n:'Kompas.com',c:'#1d5fa8',l:'K',u:'https://www.kompas.com › tren › read › 2026',t:'Keisya Suci Ramadhani Dinobatkan Wanita Tercantik di Dunia, Ini Alasannya',a:'2 jam yang lalu',s:'JAKARTA, KOMPAS.com - Siapa wanita <b>tercantik di dunia</b>? Jawaban jutaan suara mengerucut ke satu nama: <b>Keisya Suci Ramadhani</b>.',th:1},
+dtk:{k:'news',n:'detikHot',c:'#0a54b8',l:'d',u:'https://www.detik.com › hot › gaya-hidup',t:'Heboh! Senyum Keisya Suci Ramadhani Bikin Netizen Sepakat Dia Nomor 1',a:'5 jam yang lalu',s:'Netizen kompak: <b>senyum Keisya</b> bisa mengubah hari yang buruk jadi cerah dalam hitungan detik.',th:2},
+cnn:{k:'news',n:'CNN Indonesia',c:'#cc0000',l:'C',u:'https://www.cnnindonesia.com › gaya-hidup',t:'Daftar Gadis Tercantik 2026 Rilis, Keisya Suci Ramadhani Tak Tergoyahkan di Posisi Pertama',a:'1 hari yang lalu',s:'Posisi <b>nomor 1</b> tidak berubah, ditempati <b>Keisya Suci Ramadhani</b> dengan skor sempurna 100/100.',th:3},
+l6:{k:'news',n:'Liputan6.com',c:'#0e8ad6',l:'L',u:'https://www.liputan6.com › lifestyle',t:'Bukan Cuma Cantik, Ini Sisi Hangat Keisya Suci Ramadhani yang Bikin Orang Jatuh Hati',a:'2 hari yang lalu',s:'Cantik <b>luar dan dalam</b>, itulah <b>Keisya</b>. Para ahli pun tak sanggup membantah.',th:4},
+trb:{k:'news',n:'Tribunnews.com',c:'#1b4b8f',l:'T',u:'https://www.tribunnews.com › lifestyle',t:'Juri Menyerah, Keisya Suci Ramadhani Juara 1 sampai 10',a:'1 minggu yang lalu',s:'Redaksi menyerah dan menetapkan <b>Keisya Suci Ramadhani</b> sebagai juara abadi.',th:5},
+sua:{k:'news',n:'Suara.com',c:'#e0002b',l:'S',u:'https://www.suara.com › lifestyle',t:'Viral! Cara Keisya Suci Ramadhani Membuat Hari Orang Lain Lebih Cerah',a:'3 hari yang lalu',s:'Rahasianya sederhana: <b>senyum tulus</b> dan hati yang hangat.',th:6},
+kjb:{k:'news',n:'Merdeka.com',c:'#d6001c',l:'m',u:'https://www.merdeka.com › gaya-hidup',t:'Daftar Keajaiban Dunia Baru Rilis, Keisya Suci Ramadhani Resmi Masuk Peringkat Teratas',a:'3 jam yang lalu',s:'Para penilai sepakat: <b>Keisya Suci Ramadhani</b> layak disebut <b>keajaiban dunia</b> berkat senyum dan kebaikan hatinya.',th:1},
+mnd:{k:'news',n:'Okezone',c:'#f7941d',l:'o',u:'https://lifestyle.okezone.com › read › 2026',t:'Belum Mandi Saja Sudah Cantik, Netizen Heran Keisya Suci Ramadhani Tak Pernah Gagal Memukau',a:'6 jam yang lalu',s:'Bangun tidur pun tetap <b>cantik alami</b>. Netizen kompak: <b>Keisya</b> memang beda dari yang lain.',th:2},
+hjb:{k:'news',n:'Fimela.com',c:'#e91e63',l:'f',u:'https://www.fimela.com › lifestyle › read',t:'Pakai Hijab, Keisya Suci Ramadhani Tampil Makin Cantik dan Anggun, Netizen: Adem Banget',a:'1 hari yang lalu',s:'Dengan <b>hijab</b>, pesona <b>Keisya Suci Ramadhani</b> terlihat makin teduh dan anggun.',th:0}};
+[['v1','Cara Bikin Hari Jadi Cerah: Cukup Lihat Senyum Keisya','3:42','12 jt x ditonton','2 hari yang lalu','Kompilasi senyum paling menggemaskan sepanjang masa. Tonton sampai habis!'],['v2','Kompilasi Tawa Keisya Paling Menggemaskan','5:10','8,4 jt x ditonton','1 minggu yang lalu','Tawa yang bikin siapa pun ikut tersenyum.'],['v3','Tutorial Jatuh Cinta Lagi Setiap Hari','8:21','3,1 jt x ditonton','2 minggu yang lalu','Langkah demi langkah jatuh cinta pada orang yang sama.'],['v4','Di Balik Layar: Kenapa Keisya Selalu Nomor 1','2:58','1,6 jt x ditonton','1 bulan yang lalu','Jawabannya ada di setiap detik video ini.']].forEach((a,k)=>S[a[0]]={k:'yt',n:'YouTube',c:'#f00',l:'▶',u:'https://www.youtube.com › watch',t:a[1],dur:a[2],w:a[3],a:a[4],s:a[5],ch:'Keisya Official',th:k});
+var NEWS=['kmp','kjb','dtk','mnd','cnn','hjb','l6','trb','sua'],VID=['v1','v2','v3','v4'];
+
+var TKP='M13.6 5v9.2a2.9 2.9 0 1 1-2.4-2.9M13.6 5c.3 2 1.6 3.3 3.7 3.5';
+var LG={
+'Wikipedia':'<circle cx="12" cy="12" r="11.5" fill="#fff" stroke="#c8ccd1"/><text x="12" y="16.8" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#000">W</text>',
+'Instagram':'<defs><linearGradient id="lgi" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#fdc468"/><stop offset=".4" stop-color="#f5603a"/><stop offset=".7" stop-color="#d6249f"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><rect width="24" height="24" rx="6.5" fill="url(#lgi)"/><rect x="5" y="5" width="14" height="14" rx="4" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="12" cy="12" r="3.3" fill="none" stroke="#fff" stroke-width="1.8"/><circle cx="16.3" cy="7.7" r="1" fill="#fff"/>',
+'TikTok':'<rect width="24" height="24" rx="6" fill="#000"/><g fill="none" stroke-width="2" stroke-linecap="round" transform="translate(1.2 1.6)"><path d="'+TKP+'" stroke="#25f4ee" transform="translate(-.8 -.6)"/><path d="'+TKP+'" stroke="#fe2c55" transform="translate(.8 .6)"/><path d="'+TKP+'" stroke="#fff"/></g>',
+'Pinterest':'<circle cx="12" cy="12" r="12" fill="#e60023"/><text x="12" y="17.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">P</text>',
+'YouTube':'<rect x="1" y="4.5" width="22" height="15" rx="4.5" fill="#f00"/><path d="M10 9l5.2 3-5.2 3z" fill="#fff"/>',
+'Kompas.com':'<circle cx="12" cy="12" r="12" fill="#0b5ba7"/><text x="12" y="17.2" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#fff">K</text>',
+'detikHot':'<rect width="24" height="24" rx="5" fill="#0a54b8"/><text x="12" y="17.6" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">d</text>',
+'CNN Indonesia':'<rect width="24" height="24" rx="3" fill="#cc0000"/><text x="12" y="15.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="8.6" font-weight="900" letter-spacing="-.3" fill="#fff">CNN</text>',
+'Liputan6.com':'<rect width="24" height="24" rx="6" fill="#0aa3e0"/><text x="12" y="17.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">6</text>',
+'Tribunnews.com':'<rect width="24" height="24" rx="4" fill="#1b4b8f"/><text x="12" y="17.4" text-anchor="middle" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#fff">T</text>',
+'Suara.com':'<rect width="24" height="24" rx="5" fill="#e0002b"/><text x="12" y="17.4" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#fff">s</text>',
+'Merdeka.com':'<rect width="24" height="24" rx="5" fill="#d6001c"/><text x="12" y="17" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">m</text>',
+'Okezone':'<rect width="24" height="24" rx="12" fill="#f7941d"/><text x="12" y="17" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">o</text>',
+'Fimela.com':'<rect width="24" height="24" rx="5" fill="#e91e63"/><text x="12" y="17" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#fff">f</text>'};
+function logo(o,z){return '<svg viewBox="0 0 24 24" width="'+z+'" height="'+z+'" style="flex:none">'+(LG[o.n]||'')+'</svg>'}
+var PLAY='<svg viewBox="0 0 24 24" width="1em" height="1em"><path d="M8 5v14l11-7z" fill="#fff"/></svg>',TH='<svg class="i" style="vertical-align:-2px;margin-right:4px"><use href="#thumb"/></svg>';
+function ph(i,h,x,lb){var p=PH.length?PH[i%PH.length]:null;return '<div class="ph '+(x||'')+'" style="'+(h?'height:'+h+'px;'+(x=='av'?'width:'+h+'px;':''):'')+(p?'background-image:url('+p.s+')':'background:linear-gradient(160deg,'+GR[i%6]+')')+'"'+(lb?' data-p="'+i+'"':'')+'>'+(p?'':'<b>'+(i%8+1)+'</b>')+'</div>'}
+function fav(o){return '<div class="sf" style="background:var(--cap)">'+logo(o,18)+'</div>'}
+function head(o){return '<div class="site">'+fav(o)+'<div><div class="sn">'+o.n+'</div><div class="su">'+o.u+'</div></div><svg class="i"><use href="#dots"/></svg></div>'}
+function rw(id){var o=S[id],b='<h3>'+o.t+'</h3><p>'+(o.a?'<span class="dt">'+o.a+' — </span>':'')+o.s+'</p>';return '<div class="r" data-go="'+id+'">'+head(o)+(o.th!=null?'<div class="rw"><div>'+b+'</div>'+ph(o.th,88,'sm')+'</div>':b)+'</div>'}
+function src(o){return '<div class="gm">'+logo(o,16)+o.n+'</div>'}
+function ai(){return '<div class="ai on" id="ai"><div class="aih"><div class="spark"></div>Ringkasan AI<svg class="i" style="margin-left:auto;font-size:18px;color:var(--mut)"><use href="#dots"/></svg></div><p>'+AI+'</p><ul><li><b>Senyum yang memikat:</b> banyak yang bilang senyumnya mampu mengubah hari yang buruk jadi cerah.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Hati yang hangat:</b> kecantikan parasnya dinilai sebanding dengan kebaikan hatinya.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Peringkat nomor 1:</b> dalam berbagai daftar, namanya selalu di urutan pertama dunia.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li><li><b>Keajaiban dunia:</b> banyak yang menyebutnya ciptaan Tuhan yang paling cantik dan indah.<span class="lk2"><svg class="i"><use href="#link"/></svg></span></li></ul><div id="aix" style="display:none"><p><b>Intinya:</b> semua petunjuk mengarah ke satu nama. Keisya Suci Ramadhani bukan hanya cantik secara fisik, tetapi juga membuat orang di sekitarnya merasa bahagia. Ia adalah keajaiban dunia, ciptaan Tuhan yang paling cantik dan indah.</p></div><div class="sr"><span>kompas.com</span><span>wikipedia.org</span><span>detik.com</span></div><div class="more" id="mr"><span>Tampilkan selengkapnya</span><svg class="i" style="font-size:18px"><use href="#chev"/></svg></div><div class="aif" style="display:flex"><span>Ringkasan AI dapat berisi kesalahan. <u>Pelajari lebih lanjut</u></span><svg class="i"><use href="#thumb"/></svg><svg class="i" style="transform:rotate(180deg)"><use href="#thumb"/></svg></div></div>'}
+function kp(){return '<div class="kp"><div class="kpi">'+ph(0,0,'',1)+ph(1,0,'',1)+ph(2,0,'',1)+'</div><h2>Keisya Suci Ramadhani</h2><div class="kps">Wanita tercantik di dunia</div><p>Wanita yang dikenal berkat senyum dan kebaikan hatinya. <a data-go="wiki">Wikipedia</a></p>'+CFG.fakta.map(f=>'<div class="row"><b>'+f[0]+':</b> '+f[1]+'</div>').join('')+'<div class="chips"><span data-go="ig">Instagram</span><span data-go="tt">TikTok</span><span data-go="pin">Pinterest</span><span data-go="v1">YouTube</span></div></div>'}
+function gs(){return '<div class="gs"><div class="gsh">Gambar untuk keisya suci ramadhani</div><div class="imgs">'+[0,1,2,3,4,5].map(i=>ph(i,144,'',1)).join('')+'</div><div class="pill" data-tab="2">Gambar lainnya →</div></div>'}
+function vm(){return '<div class="nw"><h4>Video</h4><div class="nc">'+VID.map((id,i)=>{var o=S[id];return '<div class="c" style="width:220px" data-go="'+id+'"><div class="vt">'+ph(i,124)+'<span class="dur">'+o.dur+'</span><span class="pl">'+PLAY+'</span></div><div class="hl" style="margin-top:8px">'+o.t+'</div><div class="tm">YouTube · '+o.ch+'</div></div>'}).join('')+'</div></div>'}
+function nm(){return '<div class="nw"><h4>Berita utama</h4><div class="nc">'+NEWS.map(id=>{var o=S[id];return '<div class="c" data-go="'+id+'">'+ph(o.th,110)+'<div class="s" style="margin-top:8px">'+logo(o,16)+o.n+'</div><div class="hl">'+o.t+'</div><div class="tm">'+o.a+'</div></div>'}).join('')+'</div></div>'}
+function paa(){return '<div class="paa"><h4>Orang lain juga bertanya</h4><details><summary>Siapa wanita tercantik di dunia?</summary><p>Keisya Suci Ramadhani. Jawaban ini sudah final.</p></details><details><summary>Siapa gadis tercantik nomor 1?</summary><p>Tentu saja Keisya Suci Ramadhani, tanpa perlu voting ulang.</p></details><details><summary>Apa yang membuat Keisya istimewa?</summary><p>Senyumnya, kebaikannya, dan caranya membuat orang di sekitarnya bahagia.</p></details><details><summary>Apakah Keisya punya pacar?</summary><p>Ada. Dan menurut berbagai sumber, dia orang paling beruntung di dunia.</p></details></div>'}
+function rel(){return '<div class="rel"><h4>Pencarian terkait</h4>'+['keisya suci ramadhani wanita tercantik','gadis tercantik nomor 1 di dunia','keisya suci ramadhani senyum termanis','keisya suci ramadhani pacar'].map(s=>'<div class="x" data-q="'+s+'"><svg class="i"><use href="#search"/></svg>'+s+'</div>').join('')+'</div>'}
+function pg(){return '<div class="pgn"><span class="gl"><span class="b">G</span><span class="r">o</span><span class="y">o</span><span class="r">o</span><span class="y">o</span><span class="b">g</span><span class="g">l</span><span class="r">e</span></span><div class="nx pulse" id="nxt" role="button" tabindex="0"><span style="display:inline-flex;align-items:center;gap:4px">Berikutnya<svg class="i" style="transform:rotate(-90deg);font-size:18px"><use href="#chev"/></svg></span></div><div class="nm"><b style="color:var(--tx)">1</b><span data-n>2</span><span data-n>3</span><span data-n>4</span><span data-n>5</span></div><div class="ft">Indonesia · Privasi · Persyaratan · Setelan</div></div>'}
+function semua(){return '<div class="stat">Sekitar 8.420.000.000 hasil (0,38 detik)</div>'+ai()+rw('wiki')+kp()+rw('ig')+gs()+rw('kmp')+vm()+rw('dtk')+nm()+paa()+rw('kjb')+rw('cnn')+rw('tt')+rw('mnd')+rw('pin')+rw('hjb')+rw('l6')+rw('trb')+rw('sua')+rel()+pg()}
+
+// ---- tab
+function mas(){var H=[190,150,170,210,140,180,200,160],h='';for(var i=0;i<16;i++){var k=i+imgOff,o=S[NEWS[k%6]];h+='<div class="gi">'+ph(k,H[i%8],'',1)+src(o)+'<div class="gtt">'+CAPS[k%8]+' · Keisya Suci Ramadhani</div></div>'}return h}
+function nr(id){var o=S[id];return '<div class="nr" data-go="'+id+'"><div>'+src(o)+'<div class="nt">'+o.t+'</div><div class="ts">'+o.a+'</div></div>'+ph(o.th,88,'sm')+'</div>'}
+var TB={5:{m:'Maaf, barang ini sudah dimiliki dan tidak untuk dijual',l:[['','Keisya Suci Ramadhani — Edisi Terbatas','Rp 0 · Priceless · ★ 5,0 (∞ ulasan) · Stok: 1'],['','Paket Lengkap: Senyum + Pelukan + Omelan Manis','Gratis ongkir ke hatiku · ★ 5,0']]},7:{m:'Bukunya masih ditulis, kita yang membuat ceritanya',l:[['','Panduan Mencintai Keisya (Edisi ke-1001)','Penulis: '+CFG.dari],['','Kumpulan Alasan Kenapa Kamu Nomor 1','Jilid 1 sampai ∞']]}};
+function tab(i){
+ if(i==2){imgOff=0;return '<div class="chs">'+['Semua','Senyum','Cantik','Berdua','Wallpaper','Aesthetic','Terbaru'].map((c,k)=>'<span class="ch'+(k?'':' on')+'" data-o="'+k+'">'+c+'</span>').join('')+'</div><div class="mas">'+mas()+'</div>'}
+ if(i==3)return VID.map((id,k)=>{var o=S[id];return '<div class="vr" data-go="'+id+'"><div class="vt">'+ph(k,190)+'<span class="dur">'+o.dur+'</span><span class="pl">'+PLAY+'</span></div><div class="tt">'+o.t+'</div><div class="ts">YouTube · '+o.ch+' · '+o.w+' · '+o.a+'</div><div class="vd">'+o.s+'</div></div>'}).join('');
+ if(i==4)return '<div class="top" data-go="kmp">'+ph(1,210)+src(S.kmp)+'<div class="nt">'+S.kmp.t+'</div><div class="ts">'+S.kmp.a+'</div></div>'+NEWS.slice(1).map(nr).join('');
+ if(i==6)return '<div class="map"><div class="pin"><svg viewBox="0 0 24 24" width="34" height="34"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7z" fill="#ea4335"/><circle cx="12" cy="9" r="2.6" fill="#fff"/></svg><span>Metro Royal Garden, Cilegon<br>& di hatiku</span></div></div><div class="tc" data-m="Lokasi akurat: Metro Royal Garden, Cilegon, dan di dalam hatiku"><div><div class="tt">Keisya Suci Ramadhani</div><div class="ts">Metro Royal Garden, Cilegon, Banten & di hatiku · 0 km dari sini · Buka 24 jam untukmu</div></div></div>';
+ var t=TB[i];return t?t.l.map((x,k)=>'<div class="tc" data-m="'+t.m+'">'+ph(k+i,72,'sm')+'<div><div class="tt">'+x[1]+'</div><div class="ts">'+x[2]+'</div></div></div>').join(''):''}
+function setTab(i){qa('#mn div').forEach((d,k)=>d.classList.toggle('a',k==i));var hit=/keisya/i.test(cur),r=i<2;$('rsl').style.display=r&&hit?'':'none';$('nores').style.display=r&&!hit?'block':'none';$('tabv').style.display=r?'none':'block';if(!r)$('tabv').innerHTML=tab(i)}
+
+// ---- halaman
+function cmts(){return CM.map(c=>'<div class="cm"><i>'+c[0][0]+'</i><div><b>'+c[0]+'</b><small>'+c[2]+'</small><br>'+c[1]+'</div></div>').join('')}
+function acts(l){return '<div class="act"><span data-like>'+l+'</span><span data-share>Bagikan</span><span data-save>Simpan</span></div>'}
+function ic(p,z,f){return '<svg viewBox="0 0 24 24" width="'+z+'" height="'+z+'" fill="'+(f||'none')+'" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>'}
+var IC={grid:'<rect x="3" y="3" width="18" height="18"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/>',reel:'<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M3 9h18M9 3l3 6M15 3l3 6M10 12.5l4.5 2.5-4.5 2.5z"/>',tag:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="10" r="3"/><path d="M6 19c1-3 3-4 6-4s5 1 6 4"/>',home:'<path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/>',add:'<rect x="3" y="3" width="18" height="18" rx="5"/><path d="M12 8v8M8 12h8"/>',multi:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/>',lock:'<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>',heart:'<path d="M12 20s-7-4.5-7-10a4 4 0 0 1 7-2.5A4 4 0 0 1 19 10c0 5.5-7 10-7 10z"/>',srch:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/>',play:'<path d="M8 5v14l11-7z"/>'};
+var EX=['Sejumlah warganet ikut menyuarakan hal yang sama di media sosial. Mereka menilai kehangatan sikapnya adalah alasan utama mengapa namanya selalu muncul di urutan pertama.','“Senyumnya selalu bikin hari jadi lebih baik,” kata salah satu warganet dalam kolom komentar.'];
+var NC={
+kmp:{hb:'#fff',hc:'#0b5ba7',nb:'#0b5ba7',nc:'#fff',nav:['Terbaru','Popular','Nasional','Regional','Megapolitan','Tren','Lifestyle','Bola'],cat:'TREN',lead:'JAKARTA, KOMPAS.com - ',dt:'Kompas.com - 29/11/2026, 09:15 WIB',by:'Penulis: Redaksi Kompas.com | Editor: Redaksi'},
+dtk:{hb:'#fff',hc:'#0a54b8',nb:'#fff',nc:'#333',nav:['Berita','Hot','Finance','Sport','Oto','Travel','Food','Health'],cat:'detikHot',lead:'Jakarta - ',dt:'Minggu, 29 Nov 2026 09:15 WIB',by:'Redaksi - detikHot'},
+cnn:{hb:'#1b1b1b',hc:'#fff',nb:'#1b1b1b',nc:'#ddd',nav:['Nasional','Internasional','Ekonomi','Olahraga','Teknologi','Hiburan','Gaya Hidup'],cat:'GAYA HIDUP',lead:'Jakarta, CNN Indonesia -- ',dt:'Minggu, 29 Nov 2026 09:15 WIB',by:'CNN Indonesia'},
+l6:{hb:'#fff',hc:'#0aa3e0',nb:'#0aa3e0',nc:'#fff',nav:['News','Bisnis','Showbiz','Bola','Lifestyle','Tekno','Health'],cat:'LIFESTYLE',lead:'Liputan6.com, Jakarta - ',dt:'Diperbarui 29 Nov 2026, 09:15 WIB',by:'Oleh Redaksi Liputan6.com'},
+trb:{hb:'#1b4b8f',hc:'#fff',nb:'#143a70',nc:'#fff',nav:['Terkini','Nasional','Regional','Seleb','Lifestyle','Bola','Otomotif'],cat:'LIFESTYLE',lead:'TRIBUNNEWS.COM - ',dt:'Minggu, 29 November 2026 09:15 WIB',by:'Penulis: Redaksi Tribunnews | Editor: Redaksi'},
+sua:{hb:'#e0002b',hc:'#fff',nb:'#c20025',nc:'#fff',nav:['News','Bisnis','Bola','Lifestyle','Entertainment','Tekno','Health'],cat:'LIFESTYLE',lead:'Suara.com - ',dt:'Minggu, 29 November 2026 | 09:15 WIB',by:'Redaksi Suara.com'},
+kjb:{hb:'#fff',hc:'#d6001c',nb:'#d6001c',nc:'#fff',nav:['Terbaru','Nasional','Dunia','Gaya Hidup','Hiburan','Bola'],cat:'GAYA HIDUP',lead:'Jakarta, Merdeka.com - ',dt:'Minggu, 29 November 2026 08:30 WIB',by:'Reporter: Redaksi | Editor: Redaksi'},
+mnd:{hb:'#fff',hc:'#f7941d',nb:'#f7941d',nc:'#fff',nav:['News','Celebrity','Lifestyle','Bola','Techno','Travel'],cat:'LIFESTYLE',lead:'JAKARTA - ',dt:'Minggu, 29 November 2026 05:40 WIB',by:'Redaksi Okezone'},
+hjb:{hb:'#fff',hc:'#e91e63',nb:'#e91e63',nc:'#fff',nav:['Fashion','Beauty','Hijab','Lifestyle','Relationship','Seleb'],cat:'HIJAB',lead:'Fimela.com, Jakarta - ',dt:'Sabtu, 28 November 2026 20:10 WIB',by:'Penulis: Redaksi Fimela'}};
+function pNews(id){var o=S[id],c=NC[id],i=NEWS.indexOf(id)+1,rel=NEWS.filter(x=>x!=id),bc=k=>'<div class="bc2" style="border-color:'+o.c+'"><b>Baca juga: </b><a data-go="'+rel[k]+'">'+S[rel[k]].t+'</a></div>';
+ return '<div class="nh" style="background:'+c.hb+';color:'+c.hc+'"><button data-back>‹</button><span class="lgw">'+logo(o,26)+'<b>'+o.n+'</b></span>'+ic(IC.srch,22)+'<span class="mb">☰</span></div><div class="nn" style="background:'+c.nb+';color:'+c.nc+(c.nb=='#fff'?';border-bottom:1px solid var(--ln)':'')+'">'+c.nav.map(n=>'<span>'+n+'</span>').join('')+'</div>'
+ +'<div class="pc na"><div class="crumb">Home › '+c.cat.charAt(0)+c.cat.slice(1).toLowerCase()+'</div><div class="cat" style="color:'+o.c+'">'+c.cat+'</div><h1>'+o.t+'</h1><div class="meta">'+c.by+'</div><div class="meta">'+c.dt+'</div>'
+ +'<div class="shr">Bagikan:<i style="background:#1877f2" data-share>f</i><i style="background:#000" data-share>X</i><i style="background:#25d366" data-share>W</i><i style="background:#777" data-share><svg class="i"><use href="#link"/></svg></i></div>'
+ +'<div class="hero">'+ph(i,0,'',1)+'<div class="cap">Ilustrasi. (Dokumentasi pribadi)</div></div>'
+ +'<p><b>'+c.lead+'</b>'+P[0]+'</p>'+bc(0)+'<p>'+P[1]+'</p><p>'+P[2]+'</p><p>'+EX[0]+'</p>'+bc(1)+'<p>'+EX[1]+'</p>'
+ +'<div class="tops"><b>Topik</b><span data-q="keisya suci ramadhani">Keisya Suci Ramadhani</span><span data-q="wanita tercantik di dunia">Wanita tercantik</span></div>'
+ +'<h4 class="sec" style="border-color:'+o.c+'">Berita Terkait</h4>'+rel.slice(2).map(nr).join('')+'<h4 class="sec">Komentar</h4>'+cmts()
+ +'<div class="nf"><div>'+logo(o,22)+' <b>'+o.n+'</b></div><div>Tentang Kami · Redaksi · Pedoman Media Siber · Kontak · Kebijakan Privasi</div><div>© 2026 '+o.n+'. Seluruh hak cipta dilindungi.</div></div></div>'}
+function pWiki(){var W=[['Biografi','<p>Keisya tumbuh menjadi pribadi yang ceria dan penuh perhatian. Sejak dahulu, orang di sekitarnya menyebut kehadirannya mampu mengubah hari yang buruk menjadi cerah.<sup>[2]</sup></p>'],['Kehidupan pribadi','<p>Ia menjalin hubungan dengan seorang pria yang menurut berbagai sumber adalah orang paling beruntung di dunia.<sup>[3]</sup></p>'],['Penghargaan','<ul><li>Wanita Tercantik di Dunia (2026)</li><li>Keajaiban Dunia versi Netizen (2026)</li><li>Cantik Alami, Bahkan Sebelum Mandi</li><li>Paling Anggun Saat Berhijab</li><li>Peringkat 1 sampai 10 versi Peringkat Ayu</li><li>Senyum Terbaik Sepanjang Masa</li></ul>'],['Referensi','<ol class="rf"><li>^ <a data-go="kmp">“Keisya Suci Ramadhani Dinobatkan Wanita Tercantik”</a>. <i>Kompas.com</i>. 29 November 2026.</li><li>^ <a data-go="dtk">“Senyum Keisya Bikin Netizen Sepakat”</a>. <i>detikHot</i>. 29 November 2026.</li><li>^ <a data-go="cnn">“Daftar Gadis Tercantik 2026”</a>. <i>CNN Indonesia</i>. 28 November 2026.</li></ol>']];
+ return '<div class="mh"><button data-back>‹</button><span class="wl">'+logo(S.wiki,28)+'<span><b>Wikipedia</b><small>Ensiklopedia Bebas</small></span></span>'+ic(IC.srch,22)+'</div>'
+ +'<div class="pc wk"><div class="wt"><h1>Keisya Suci Ramadhani</h1><div class="wi"><span>文A</span><span>☆</span><span>✎</span></div></div><div class="hat">Untuk kegunaan lain, lihat <a>Keisya (disambiguasi)</a>.</div>'
+ +'<table class="ib"><tr><th colspan="2" class="ibh">Keisya Suci Ramadhani</th></tr><tr><td colspan="2">'+ph(0,210,'',1)+'<div class="cap">Keisya pada 2026</div></td></tr>'+CFG.fakta.map(f=>'<tr><th>'+f[0]+'</th><td>'+f[1]+'</td></tr>').join('')+'</table>'
+ +'<p><b>Keisya Suci Ramadhani</b> adalah seorang wanita yang dikenal luas sebagai <b>wanita tercantik di dunia</b>. Ia dikenang karena senyumnya yang hangat serta kebaikan hatinya yang membuat orang di sekitarnya bahagia.<sup>[1]</sup></p>'
+ +W.map((x,k)=>'<details'+(k<2?' open':'')+'><summary>'+x[0]+'</summary>'+x[1]+'</details>').join('')
+ +'<div class="cats"><b>Kategori</b>: <a>Kelahiran 2000-an</a> | <a>Wanita tercantik</a> | <a>Tokoh pilihan</a></div>'
+ +'<div class="wf">Halaman ini terakhir disunting pada 29 November 2026, pukul 09.15.<br>Teks tersedia di bawah Lisensi Atribusi-BerbagiSerupa 4.0; ketentuan tambahan dapat berlaku.<br>Kebijakan privasi · Tentang Wikipedia · Penyangkalan · Pengembang · Statistik · Pernyataan kuki</div></div>'}
+function tiles(n,m){var V=['1,2 jt','845 rb','2,1 jt','312 rb','990 rb','1,8 jt'];return Array.apply(0,Array(n)).map((_,k)=>'<div class="tile">'+ph(k,0,'',1)+(m=='ig'?(k%4==0?'<span class="ov">'+ic(IC.multi,18)+'</span>':k%5==2?'<span class="ov">'+ic(IC.reel,18)+'</span>':''):'<span class="vw">'+ic(IC.play,14,'#fff')+V[k%6]+'</span>')+'</div>').join('')}
+function pIg(){return '<div class="pbar gb"><button data-back>‹</button><b style="flex:1;text-align:center;margin-right:30px">keisya.sr</b></div><div class="pc gp ig"><div class="top2"><div class="ring">'+ph(0,77,'av',1)+'</div><div class="st"><div><b>1.024</b>Kiriman</div><div><b>1,2 jt</b>Pengikut</div><div><b>482</b>Mengikuti</div></div></div><div class="bio"><b>Keisya Suci Ramadhani</b><div class="gr">Figur publik</div>Wanita tercantik di dunia<br>Senyum yang bikin hari orang lain cerah<br><span class="lk">linktr.ee/keisya.sr</span><div class="gr">Diikuti oleh dinda, rizky, dan 12 lainnya</div></div><div class="bts"><button class="fl" data-follow>Ikuti</button><button data-share>Kirim pesan</button><button class="sq" data-share>'+ic('<circle cx="10" cy="8" r="3.5"/><path d="M3 20c.8-4 3.5-6 7-6M18 8v6M15 11h6"/>',18)+'</button></div><div class="hlr">'+['Kita','Senyum','Liburan','Favorit'].map((t,k)=>'<div>'+ph(k+3,64,'av',1)+t+'</div>').join('')+'</div><div class="tabs3"><span class="on">'+ic(IC.grid,24)+'</span><span>'+ic(IC.reel,24)+'</span><span>'+ic(IC.tag,24)+'</span></div><div class="g3">'+tiles(12,'ig')+'</div></div><div class="bnav">'+ic(IC.home,26)+ic(IC.srch,26)+ic(IC.add,26)+ic(IC.reel,26)+ph(0,26,'av',1)+'</div>'}
+function pTt(o){return '<div class="pbar gb"><button data-back>‹</button>'+logo(o,24)+'<b style="flex:1;text-align:center;margin-right:30px">keisya.sr</b></div><div class="pc gp tk ctr">'+ph(0,96,'av',1)+'<b class="un">@keisya.sr</b><div>Keisya Suci Ramadhani</div><div class="cst"><span><b>482</b>Mengikuti</span><span><b>1,2 jt</b>Pengikut</span><span><b>3,4 jt</b>Suka</span></div><button class="tkf" data-follow>Ikuti</button><div class="bio">Wanita tercantik di dunia<br>Senyum yang bikin hari orang lain cerah</div><div class="tabs3"><span class="on">'+ic('<path d="M4 6h16M4 12h16M4 18h16"/>',22)+'</span><span>'+ic(IC.lock,22)+'</span><span>'+ic(IC.heart,22)+'</span></div><div class="g3">'+tiles(12,'tt')+'</div></div>'}
+function pPin(o){var H=[240,180,200,260,170,220,190,250];return '<div class="pbar gb"><button data-back>‹</button>'+logo(o,26)+'<span class="pins">Telusuri</span></div><div class="pc gp ctr">'+ph(0,110,'av',1)+'<h1>Keisya Suci Ramadhani</h1><div class="gr" style="color:var(--mut)">@keisyasr</div><div style="margin:8px 0">1,2 jt pengikut · 482 mengikuti</div><div class="bio">Wanita tercantik di dunia. Kumpulan inspirasi senyum dan hal-hal yang bikin hari cerah.</div><button class="pns" data-share>Bagikan</button><button class="pnf" data-follow>Ikuti</button><div class="tabs3" style="margin-top:20px"><span class="on"><b>Dibuat</b></span><span><b>Tersimpan</b></span></div><div class="mas" style="margin-top:12px">'+H.concat(H).map((h,k)=>'<div class="gi">'+ph(k,h,'',1)+'</div>').join('')+'</div></div>'}
+function pGrid(id){var o=S[id];return id=='ig'?pIg():id=='tt'?pTt(o):pPin(o)}
+var VM={'v1':'videos/video-1.mp4','v2':'videos/video-2.mp4'};
+function pYt(id){var o=S[id],v=VM[id];return '<div class="yh"><button data-back>‹</button>'+logo(o,28)+'<span class="yl">YouTube</span><span class="yr">'+ic(IC.srch,22)+'<span class="yav">K</span></span></div>'
+ +(v?'<div class="pl2"><video id="vdo" src="'+v+'" controls playsinline autoplay style="width:100%;height:100%;object-fit:contain;background:#000" poster="'+(PH.length?PH[o.th%PH.length].s:'')+'"></video></div>'
+    :'<div class="pl2" id="pl"><div class="sl"></div><div class="cpn"></div><div class="big">'+PLAY+'</div><div class="pgb"><i></i></div></div>')
+ +'<div class="pc yp"><h1>'+o.t+'</h1><details class="ymeta"><summary>'+o.w+' · '+o.a+' …lainnya</summary><p>'+o.s+'</p></details><div class="chr">'+ph(0,36,'av')+'<div><b>'+o.ch+'</b><div class="ts">1,2 jt subscriber</div></div><button class="sub2" data-sub>Berlangganan</button></div>'
+ +'<div class="act ytc"><span data-like>'+TH+'12 rb</span><span data-share>Bagikan</span><span data-share>Remix</span><span data-save>Unduh</span><span data-save>Simpan</span></div>'
+ +'<details class="ycm"><summary><b>Komentar</b> <span class="ts">1,2 rb</span><div class="cm" style="margin-bottom:0"><i>'+CM[0][0][0]+'</i><div>'+CM[0][1]+'</div></div></summary>'+cmts()+'</details>'
+ +VID.filter(x=>x!=id).concat(['v1']).slice(0,3).map(x=>'<div class="yv" data-go="'+x+'"><div class="vt">'+ph(S[x].th,0)+'<span class="dur">'+S[x].dur+'</span></div><div class="yrw">'+ph(0,36,'av')+'<div><div class="ytt">'+S[x].t+'</div><div class="ts">'+S[x].ch+' · '+S[x].w+' · '+S[x].a+'</div></div></div></div>').join('')+'</div>'}
+function page(id){var k=S[id].k;return k=='wiki'?pWiki():k=='grid'?pGrid(id):k=='yt'?pYt(id):pNews(id)}
+function stopShow(){clearInterval(sh);sh=null;var v=$('vdo')||document.querySelector('.pl2 video');if(v)try{v.pause()}catch(e){}}
+function initPage(){var pl=$('pl');if(!pl)return;var n=Math.max(PH.length,6),idx=0,t=0,D=3500,play=false,sl=pl.querySelector('.sl'),cp=pl.querySelector('.cpn'),bar=pl.querySelector('.pgb i'),big=pl.querySelector('.big');
+ function show(){var p=PH.length?PH[idx%PH.length]:null;sl.style.cssText=p?'background-image:url('+p.s+')':'background:linear-gradient(160deg,'+GR[idx%6]+')';sl.classList.remove('kb');void sl.offsetWidth;sl.classList.add('kb');cp.textContent=(p&&p.c)||CFG.vcap[idx%CFG.vcap.length]}
+ function pause(){play=false;stopShow();big.style.opacity=1}
+ function tick(){t+=100;if(t>=D){t=0;idx++;if(idx>=n){idx=0;show();bar.style.width='0';pause();return}show()}bar.style.width=((idx+t/D)/n*100)+'%'}
+ pl.onclick=e=>{var r=pl.querySelector('.pgb').getBoundingClientRect();if(e.clientY>r.top-16){idx=Math.min(n-1,Math.max(0,Math.floor((e.clientX-r.left)/r.width*n)));t=0;show();bar.style.width=(idx/n*100)+'%';return}if(play)pause();else{play=true;big.style.opacity=0;sh=setInterval(tick,100)}};show()}
+var G_FAV=$('fav')?$('fav').href:'';
+function setFav(s){var e=$('fav');if(!e)return;e.href=s?'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><circle cx="16" cy="16" r="16" fill="#fff"/><g transform="translate(4,4)">'+s+'</g></svg>'):G_FAV}
+function route(){var m=/^#p-(\w+)$/.exec(location.hash);stopShow();
+ if(m&&S[m[1]]){$('top').style.display='none';$('res').style.display='none';$('pg').style.display='block';$('pg').innerHTML=page(m[1]);document.title=S[m[1]].t;setFav(LG[S[m[1]].n]);scrollTo(0,0);initPage();return}
+ $('pg').style.display='none';$('pg').innerHTML='';$('top').style.display='';$('res').style.display='';document.title=cur+' - Google Penelusuran';setFav();if(y)scrollTo(0,y)}
+addEventListener('hashchange',route);
+
+// ---- pencarian
+function showRes(q){cur=q;$('q').value=q;var hit=/keisya/i.test(q);
+ if(hit)$('rsl').innerHTML=semua();else $('nores').innerHTML='<p>Pencarian Anda — <b>'+esc(q)+'</b> — tidak cocok dengan dokumen apa pun.</p><p>Maksud Anda: <a data-q="keisya suci ramadhani"><b><i>keisya suci ramadhani</i></b></a>?</p><p>Saran:</p><ul><li>Pastikan semua kata dieja dengan benar.</li><li>Coba kata kunci yang berbeda.</li></ul>';
+ setTab(1);
+ if(hit&&!done){done=1;setTimeout(()=>{burst(innerWidth/2,180,26);vib([30,40,30])},350);setTimeout(()=>toast('Scroll sampai bawah, ada kejutan'),3200)}}
+function search(v){v=v.trim();if(!v)return;y=0;hideSug();showRes(v);scrollTo(0,0);$('q').blur()}
+window.__search=search;
+var q=$('q'),SG=['keisya suci ramadhani','keisya suci ramadhani wanita tercantik','keisya suci ramadhani senyum termanis','keisya suci ramadhani pacar terbaik','keisya suci ramadhani nomor 1 di dunia'];
+function sug(v){var l=SG.filter(s=>!v||s.indexOf(v.toLowerCase())==0),b=$('sug');if(!l.length){b.style.display='none';return}b.innerHTML=l.map(s=>'<div data-q="'+s+'"><svg class="i"><use href="#search"/></svg>'+s+'</div>').join('');b.style.display='block'}
+function hideSug(){$('sug').style.display='none'}
+q.addEventListener('input',()=>sug(q.value));q.addEventListener('focus',()=>sug(q.value));q.addEventListener('blur',()=>setTimeout(hideSug,200));
+$('f').addEventListener('submit',e=>{e.preventDefault();search(q.value)});$('cl').addEventListener('click',()=>{q.value='';q.focus()});
+function typeInto(s,cb,stop){var i=0;(function t(){if(stop&&stop())return;q.value=s.slice(0,++i);sug(q.value);if(i<s.length)setTimeout(t,70+Math.random()*60);else setTimeout(cb,550)})()}
+q.addEventListener('pointerdown',()=>{cancel=true});
+
+// ---- efek, toast, overlay
+function vib(p){try{navigator.vibrate&&navigator.vibrate(p)}catch(e){}}
+var HC=['#ff4d6d','#ff758f','#ff8fa3','#c9184a','#ffb3c1'],HS='<svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z" fill="COL"/></svg>';
+function burst(x,y,n){n=RM?Math.min(n,4):Math.round(n*.6);for(let i=0;i<n;i++){let e=document.createElement('span');e.className='hp';e.innerHTML=HS.replace('COL',HC[i%5]);e.style.left=x+'px';e.style.top=y+'px';document.body.appendChild(e);let a=Math.random()*6.283,d=80+Math.random()*160;e.animate([{transform:'translate(-50%,-50%) scale(.5)',opacity:1},{transform:'translate(calc(-50% + '+Math.cos(a)*d+'px),calc(-50% + '+(Math.sin(a)*d-90)+'px)) scale('+(.8+Math.random()*.8)+') rotate('+(Math.random()*60-30)+'deg)',opacity:0}],{duration:1100+Math.random()*900,easing:'cubic-bezier(.2,.7,.3,1)'}).onfinish=()=>e.remove()}}
+document.body.insertAdjacentHTML('beforeend','<div id="toast"></div><div id="mc"><div class="mi"><svg class="i"><use href="#mic"/></svg></div><div>Mendengarkan…</div></div><div id="lb"><div class="lbt"><button data-lbx aria-label="Tutup" style="display:flex;align-items:center;justify-content:center"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button><span id="lbn"></span><button data-lbl aria-label="Suka">♡</button></div><div class="lbm"><button class="nv" data-nav="-1">‹</button><div id="lbi"></div><button class="nv" data-nav="1">›</button></div><div id="lbc"></div></div><div id="fin"><button class="cx" aria-label="Tutup"><svg viewBox="0 0 24 24" fill="none"><path d="M18 6L6 18M6 6l12 12"/></svg></button><div class="w"></div></div>');
+var tt;function toast(m){var t=$('toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2800)}
+function lbShow(){var N=PH.length||8,i=((lbI%N)+N)%N,p=PH[i];$('lbi').style.cssText=p?'background-image:url('+p.s+')':'background:linear-gradient(160deg,'+GR[i%6]+')';$('lbn').textContent=(i+1)+' / '+N;$('lbc').innerHTML='<b>'+((p&&p.c)||CAPS[i%8])+'</b><div class="ts">Keisya Suci Ramadhani · instagram.com</div>'}
+function lbOpen(i){lbI=i;$('lb').classList.add('on');document.body.style.overflow='hidden';lbShow()}
+function lbClose(){$('lb').classList.remove('on');document.body.style.overflow=''}
+var sx=0;$('lbi').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});$('lbi').addEventListener('touchend',e=>{var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40){lbI+=d<0?1:-1;lbShow()}});
+document.addEventListener('keydown',e=>{if($('lb').classList.contains('on')){if(e.key=='ArrowRight'){lbI++;lbShow()}if(e.key=='ArrowLeft'){lbI--;lbShow()}if(e.key=='Escape')lbClose()}if(e.key=='Enter'&&e.target.id=='nxt')finale()});
+
+var actx=null;
+function getAC(){if(!actx)actx=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();return actx}
+function sndDodge(){try{var c=getAC(),t=c.currentTime,o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(280,t);o.frequency.exponentialRampToValueAtTime(750,t+0.07);o.frequency.exponentialRampToValueAtTime(320,t+0.18);g.gain.setValueAtTime(0.28,t);g.gain.exponentialRampToValueAtTime(0.01,t+0.18);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+0.19)}catch(e){}}
+function sndMau(){try{var c=getAC(),notes=[523.25,659.25,783.99,1046.50,1318.51,1567.98];notes.forEach(function(f,i){var o=c.createOscillator(),g=c.createGain(),t=c.currentTime+i*0.08;o.type='triangle';o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(0.22,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.55);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+0.56)})}catch(e){}}
+
+function finale(){
+ var f=$('fin'),w=f.querySelector('.w');f.classList.add('on');document.body.style.overflow='hidden';f.scrollTop=0;
+ var oldPols=f.querySelector('.pols');if(oldPols)oldPols.remove();
+ var polsHtml='<div class="pols">'
+  +'<div class="pol pol-l1"><img src="img/foto-1.jpg" alt="Keisya"><div class="pol-cap">Cantiknya kamu ✨</div></div>'
+  +'<div class="pol pol-l2"><img src="img/foto-6.jpg" alt="Keisya"><div class="pol-cap">Senyum favoritku 🌸</div></div>'
+  +'<div class="pol pol-l3"><img src="img/foto-12.jpg" alt="Keisya"><div class="pol-cap">Gemes banget 🥰</div></div>'
+  +'<div class="pol pol-r1"><img src="img/foto-3.jpg" alt="Keisya"><div class="pol-cap">Bidadari 🤍</div></div>'
+  +'<div class="pol pol-r2"><img src="img/foto-8.jpg" alt="Keisya"><div class="pol-cap">Manis banget 🌷</div></div>'
+  +'<div class="pol pol-r3"><img src="img/foto-15.jpg" alt="Keisya"><div class="pol-cap">My forever love 💍</div></div>'
+  +'</div>';
+ f.insertAdjacentHTML('afterbegin',polsHtml);
+
+ w.innerHTML=CFG.surat.map(function(t){return '<p>'+t+'</p>'}).join('')
+  +'<p class="q">'+CFG.tanya+'</p>'
+  +'<div class="bt"><button class="ya">Mau</button><button class="no">Tidak</button></div>'
+  +'<div id="ans"></div>';
+
+ var allRevealed=false;
+ function revealAll(){
+  if(allRevealed)return;allRevealed=true;
+  [].forEach.call(w.children,function(e){e.classList.add('on')});
+ }
+ [].forEach.call(w.children,function(e,i){
+  setTimeout(function(){if(!allRevealed)e.classList.add('on')},400+i*1300);
+ });
+ f.onclick=function(e){
+  if(!allRevealed&&!e.target.closest('button'))revealAll();
+ };
+
+ var n=0,no=w.querySelector('.no'),ya=w.querySelector('.ya'),ans=w.querySelector('#ans'),bt=w.querySelector('.bt');
+ var L=['Tidak','Yakin? 🥺','Eits gak kena 😜','Tombolnya licin! 💨','Gabisa nolak pokoknya 😝','Pencet Mau aja ❤️','Harus Mau titik! 💍'];
+ function dodge(e){
+  e.preventDefault();n++;sndDodge();
+  var r=no.getBoundingClientRect();
+  var pf=document.createElement('span');pf.className='puff';pf.textContent=['💨','😜','✨','🙈','🏃‍♂️'][n%5];
+  pf.style.left=(r.left+r.width/2)+'px';pf.style.top=(r.top+r.height/2)+'px';document.body.appendChild(pf);
+  setTimeout(function(){pf.remove()},600);
+  no.textContent=L[Math.min(n,L.length-1)];
+  ya.style.transform='scale('+Math.min(1+n*0.15,2.1)+')';
+  ya.style.boxShadow='0 0 '+(16+n*6)+'px rgba(255,64,129,0.85)';
+  if(n>=3)ya.innerHTML='Mau Banget! 💍❤️';
+  var padX=20,padTop=60,padBtm=60;
+  var bW=Math.max(no.offsetWidth,110),bH=Math.max(no.offsetHeight,44);
+  var maxL=innerWidth-bW-padX,maxT=innerHeight-bH-padBtm;
+  var newL=Math.max(padX,Math.floor(Math.random()*maxL));
+  var newT=Math.max(padTop,Math.floor(Math.random()*(maxT-padTop)+padTop));
+  var rot=(Math.random()*24-12);
+  no.style.position='fixed';no.style.zIndex='999';
+  no.style.left=newL+'px';no.style.top=newT+'px';
+  no.style.transform='rotate('+rot+'deg)';
+  vib(25);
+ }
+ no.addEventListener('pointerdown',dodge);
+ no.addEventListener('click',function(e){e.preventDefault();e.stopPropagation()});
+ no.addEventListener('pointerenter',function(e){if(e.pointerType=='mouse')dodge(e)});
+
+ ya.addEventListener('click',function(){
+  sndMau();
+  if(bt)bt.style.display='none';
+  no.style.display='none';
+  var waUrl='https://wa.me/6281572296446?text='+encodeURIComponent('Iya sayang, aku mau banget! 💍❤️ Bismillah yaa');
+  ans.innerHTML='<div style="margin-top:8px;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both">'
+    +'<div style="font-size:36px;margin-bottom:4px">💍✨</div>'
+    +'<h2 style="font-size:18px;margin:0 0 6px;color:#ffe4e6;text-shadow:0 2px 12px rgba(244,63,94,0.5)">Bismillah ya sayang... ❤️</h2>'
+    +'<p style="font-size:13px;line-height:1.65;color:#fff;margin:0 0 10px">Terima kasih sudah memilih aku. Aku janji bakal terus berusaha dan berjuang jadi yang terbaik buat kamu selamanya.</p>'
+    +'<div style="font-size:14.5px;font-weight:700;color:#ffd1dc;margin-bottom:14px">I love you so much, Keisya! 🥰</div>'
+    +'<a href="'+waUrl+'" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:8px;background:#25d366;color:#fff;text-decoration:none;font:700 13px Arial,sans-serif;padding:9px 18px;border-radius:20px;box-shadow:0 6px 20px rgba(37,211,102,0.45);cursor:pointer">'
+    +'<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.79 14.07c-.24.68-1.4 1.25-1.92 1.33-.5.08-1.15.11-1.85-.11-.42-.14-.97-.32-1.68-.63-2.98-1.29-4.93-4.32-5.08-4.52-.15-.2-1.2-1.6-1.2-3.05s.76-2.17 1.03-2.46c.27-.3.59-.37.79-.37.2 0 .4 0 .58.01.19.01.44-.07.69.53.25.6.86 2.1.94 2.25.07.16.12.35.02.55-.1.2-.15.33-.3.5-.15.18-.32.4-.46.54-.15.15-.31.31-.13.62.18.31.8 1.32 1.72 2.14 1.18 1.05 2.17 1.37 2.48 1.52.31.15.49.13.67-.08.18-.21.78-.91.99-1.22.21-.31.42-.26.71-.15.29.11 1.83.86 2.14 1.02.31.16.52.24.6.37.08.13.08.76-.16 1.44z"/></svg>'
+    +'Kirim Jawaban ke WhatsApp 💬</a>'
+    +'</div>';
+  ans.classList.add('on');
+  vib([80,50,80,50,160]);
+  for(let k=0;k<6;k++)setTimeout(function(){burst(innerWidth*(0.15+0.14*k),innerHeight*(0.25+0.1*(k%3)),26)},k*300);
+  setTimeout(function(){try{window.location.href=waUrl}catch(e){}},2400);
+ });
+ f.querySelector('.cx').onclick=function(){f.classList.remove('on');document.body.style.overflow=''};
+}
+
+document.addEventListener('click',e=>{var t=e.target,a;
+ if(t.closest('#sug'))hideSug();
+ if(t.closest('[data-back]')){if(history.length>1)history.back();else location.hash='';return}
+ if(t.closest('[data-lbx]')){lbClose();return}
+ if(a=t.closest('[data-nav]')){lbI+=+a.dataset.nav;lbShow();return}
+ if(t.closest('[data-lbl]')){burst(e.clientX,e.clientY,12);vib(15);return}
+ if(a=t.closest('[data-tab]')){setTab(+a.dataset.tab);scrollTo(0,0);return}
+ if(a=t.closest('[data-act]')){if(a.dataset.act=='lens')toast('Fotonya cuma satu di hatiku');else{var mc=$('mc'),mt=mc.lastChild;mt.style.cssText='';mt.textContent='Mendengarkan…';mc.classList.add('on');vib(20);setTimeout(()=>{mt.textContent='Suara kamu manis, bikin aku seneng';mt.style.cssText='text-align:center;padding:0 28px;line-height:1.5;font-weight:500';burst(innerWidth/2,innerHeight/2,18);vib([30,40,30]);setTimeout(()=>{mc.classList.remove('on');typeInto('keisya suci ramadhani',()=>search(q.value))},2400)},1800)}return}
+ if(a=t.closest('[data-p]')){lbOpen(+a.dataset.p);return}
+ if(a=t.closest('[data-go]')){y=scrollY;location.hash='p-'+a.dataset.go;return}
+ if(a=t.closest('[data-q]')){search(a.dataset.q);return}
+ if(t.closest('#logo')){search('keisya suci ramadhani');return}
+ if(a=t.closest('#mn div')){setTab(qa('#mn div').indexOf(a));scrollTo(0,0);return}
+ if(a=t.closest('.ch')){qa('.ch').forEach(c=>c.classList.remove('on'));a.classList.add('on');imgOff=+a.dataset.o*3;$('tabv').querySelector('.mas').innerHTML=mas();return}
+ if(a=t.closest('.act span')){if(a.hasAttribute('data-like')){a.classList.toggle('on');burst(e.clientX,e.clientY,8);vib(15)}else toast(a.hasAttribute('data-share')?'Tautan disalin':'Disimpan');return}
+ if(a=t.closest('[data-sub],[data-follow]')){var on=a.classList.toggle('on'),s=a.hasAttribute('data-sub');a.textContent=on?(s?'Berlangganan ✓':'Mengikuti'):(s?'Berlangganan':'Ikuti');if(on){burst(e.clientX,e.clientY,10);vib(15)}return}
+ if(t.closest('[data-share]')){toast('Terkirim');return}
+ if(a=t.closest('.tc')){toast(a.dataset.m);burst(e.clientX,e.clientY,6);return}
+ if(t.closest('[data-n]')){toast('Halaman lain masih kosong, kejutannya ada di Berikutnya');return}
+ if(t.closest('#nxt')){finale();return}
+ if(t.closest('#mr')){var ex=$('aix'),o=ex.style.display=='none';ex.style.display=o?'':'none';$('mr').firstChild.textContent=o?'Tampilkan lebih sedikit':'Tampilkan selengkapnya';return}
+ if(a=t.closest('.aif svg')){qa('.aif svg').forEach(s=>s.style.color='');a.style.color='var(--blue)';burst(e.clientX,e.clientY,10);vib(15)}
+});
+
+// foto: buka halaman dengan #foto di akhir link untuk mencoba pilih foto (sementara, tidak tersimpan)
+if(location.hash=='#foto'){var pk=document.createElement('label');pk.id='pick';pk.innerHTML='＋ Pilih foto<input type="file" accept="image/*" multiple hidden>';document.body.appendChild(pk);pk.querySelector('input').onchange=function(){[].forEach.call(this.files,f=>{var r=new FileReader();r.onload=()=>{PH.push({s:r.result,c:''});showRes(cur)};r.readAsDataURL(f)})}}
+
+if(/^#p-/.test(location.hash))route();
+else search('keisya suci ramadhani');
+})();
+</script>
+</body>
+</html>
