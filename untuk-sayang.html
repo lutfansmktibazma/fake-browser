@@ -116,6 +116,8 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 #fin .no{background:rgba(255,255,255,.2);backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.3);transition:all .35s cubic-bezier(.34,1.56,.64,1);box-shadow:0 4px 14px rgba(0,0,0,0.2)}
 #fin .cx{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:14px;background:rgba(255,255,255,0.15);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:20px;color:#fff;cursor:pointer;border:0;backdrop-filter:blur(4px);z-index:100}
 .puff{position:fixed;pointer-events:none;z-index:1000;font-size:24px;animation:pff .6s ease-out forwards}@keyframes pff{0%{transform:scale(.5) translate(-50%,-50%);opacity:1}100%{transform:scale(1.4) translate(-50%,-120%);opacity:0}}
+.cur{display:inline-block;color:#ffe4e6;animation:blk .7s infinite;font-weight:300;margin-left:2px}@keyframes blk{50%{opacity:0}}
+.popIn{animation:popIn .5s cubic-bezier(.34,1.56,.64,1) both}@keyframes popIn{from{opacity:0;transform:scale(.75)}to{opacity:1;transform:scale(1)}}
 @media(min-width:700px){#imgv{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:900px){.gh,.mn,.rs,#nores,#imgv,#tabv{max-width:840px}body{font-size:15px}.gh .gl{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.pulse,.pin,#mc .mi{animation:none}}
@@ -239,8 +241,8 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 var CFG={nama:'Keisya',dari:'Aku',
  fakta:[['Lahir','Tanggal lahirnya di sini'],['Julukan','Nomor 1 di dunia'],['Pasangan','Pacarnya yang paling beruntung'],['Dikenal karena','Senyum dan hati yang hangat'],['Domisili','Metro Royal Garden, Cilegon, Banten, dan di hatiku']],
  vcap:['Hai sayang','Ini video kecil untukmu','Setiap foto punya cerita','Terima kasih sudah ada','Aku sayang kamu'],
- surat:['Hai Keisya sayang... ❤️','Halaman ini kubuat khusus buat kamu, untuk ngingetin betapa berharganya kamu di hidup aku.','Dari miliaran orang di dunia, kamu satu-satunya yang selalu berhasil bikin aku jatuh cinta setiap hari.','Aku sayang banget sama kamu... Sabar dan tunggu aku ya, sampai waktunya tiba.'],
- tanya:'Kamu mau kan jadi istri aku nanti? 💍❤️'};
+ surat:['Hai Keisya.','Halaman ini kubuat sederhana aja, buat ngingetin satu hal yang penting.','Makasih ya udah selalu nemenin aku, sabar sama aku, dan selalu jadi orang yang paling bikin aku nyaman.','Aku sayang banget sama kamu. Tunggu aku ya, pelan-pelan kita wujudin mimpi kita bareng-bareng.'],
+ tanya:'Kamu mau kan, nemenin aku terus dan jadi istri aku nanti? 💍'};
 var PH=[
   {s:'img/foto-1.jpg',c:''},
   {s:'img/foto-2.jpg',c:''},
@@ -448,11 +450,46 @@ function sndMau(){try{var c=getAC(),notes=[523.25,659.25,783.99,1046.50,1318.51,
 
 function finale(){
  var f=$('fin'),w=f.querySelector('.w');f.classList.add('on');document.body.style.overflow='hidden';f.scrollTop=0;
- w.innerHTML='<div class="card">'+CFG.surat.map(t=>'<p>'+t+'</p>').join('')+'<p class="q">'+CFG.tanya+'</p><div class="bt"><button class="ya">Mau</button><button class="no">Tidak</button></div><div id="ans"></div></div>';
- var card=w.querySelector('.card');
- [].forEach.call(card.children,(e,i)=>setTimeout(()=>e.classList.add('on'),450+i*1500));
- var n=0,no=card.querySelector('.no'),ya=card.querySelector('.ya'),ans=$('ans');
- var L=['Tidak','Yakin nih? 🥺','Eits, gak kena 😜','Tombolnya kaboor! 🏃‍♂️💨','Licin banget kan? 😝','Klik Mau aja yuk 💖','Gabisa nolak pokoknya! 🥰','Harus MAU titik! 💍❤️'];
+ w.innerHTML='<div class="card" id="fcard"><div id="ftxt"></div><div id="fbt" class="bt" style="display:none"><button class="ya">Mau</button><button class="no">Tidak</button></div><div id="ans"></div></div>';
+ var ftxt=$('ftxt'),fbt=$('fbt'),ans=$('ans'),fcard=$('fcard');
+ var lines=CFG.surat.concat([CFG.tanya]);
+ var skipped=false;
+ function finishTyping(){
+  if(skipped)return;skipped=true;
+  ftxt.innerHTML=CFG.surat.map(t=>'<p style="margin:0 0 14px">'+t+'</p>').join('')+'<p class="q" style="margin:8px 0 0">'+CFG.tanya+'</p>';
+  fbt.style.display='flex';fbt.classList.add('popIn');
+ }
+ var lineIdx=0;
+ function typeNext(){
+  if(skipped||lineIdx>=lines.length){finishTyping();return;}
+  var p=document.createElement('p');
+  if(lineIdx===lines.length-1){p.className='q';p.style.marginTop='8px';}
+  else{p.style.marginBottom='14px';p.style.marginTop='0';}
+  ftxt.appendChild(p);
+  var curText=lines[lineIdx],charIdx=0;
+  var cursor=document.createElement('span');cursor.className='cur';cursor.textContent='|';
+  p.appendChild(cursor);
+  function nextChar(){
+   if(skipped)return;
+   if(charIdx<curText.length){
+    cursor.insertAdjacentText('beforebegin',curText.charAt(charIdx++));
+    var sp=28+Math.random()*20;
+    if(',.?!'.indexOf(curText.charAt(charIdx-1))!==-1)sp+=120;
+    setTimeout(nextChar,sp);
+   }else{
+    cursor.remove();
+    lineIdx++;
+    if(lineIdx<lines.length)setTimeout(typeNext,380);
+    else{fbt.style.display='flex';fbt.classList.add('popIn');}
+   }
+  }
+  nextChar();
+ }
+ setTimeout(typeNext,350);
+ fcard.onclick=function(e){if(!skipped&&!e.target.closest('button'))finishTyping();};
+
+ var n=0,no=fbt.querySelector('.no'),ya=fbt.querySelector('.ya');
+ var L=['Tidak','Yakin? 🥺','Eits gak kena 😜','Tombolnya licin! 💨','Gabisa nolak pokoknya 😝','Pencet Mau aja ❤️','Harus Mau titik! 💍'];
  function dodge(e){
   e.preventDefault();n++;sndDodge();
   var r=no.getBoundingClientRect();
@@ -460,7 +497,7 @@ function finale(){
   pf.style.left=(r.left+r.width/2)+'px';pf.style.top=(r.top+r.height/2)+'px';document.body.appendChild(pf);
   setTimeout(()=>pf.remove(),600);
   no.textContent=L[Math.min(n,L.length-1)];
-  ya.style.transform='scale('+Math.min(1+n*0.16,2.2)+')';
+  ya.style.transform='scale('+Math.min(1+n*0.15,2.1)+')';
   ya.style.boxShadow='0 0 '+(16+n*6)+'px rgba(255,64,129,0.85)';
   if(n>=3)ya.innerHTML='Mau Banget! 💍❤️';
   var padX=20,padTop=60,padBtm=60;
@@ -478,10 +515,9 @@ function finale(){
  no.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')dodge(e)});
  ya.addEventListener('click',()=>{
   sndMau();
-  card.querySelector('.bt').style.display='none';
-  card.querySelector('.q').style.display='none';
+  fbt.style.display='none';
   no.style.display='none';
-  ans.innerHTML='<div style="margin-top:10px"><div style="font-size:52px;margin-bottom:8px">💍✨</div><h2 style="font-size:28px;margin:0 0 10px;color:#ffe4e6;text-shadow:0 2px 12px rgba(244,63,94,0.5)">Bismillah ya sayang... ❤️</h2><p style="font-size:18px;line-height:1.6;color:#fff;margin:0 0 14px">Terima kasih sudah memilih aku. Aku janji bakal terus berusaha dan berjuang jadi yang terbaik buat kamu selamanya.</p><div style="font-size:22px;font-weight:700;color:#ffd1dc">I love you so much, Keisya! 🥰</div></div>';
+  ans.innerHTML='<div style="margin-top:14px;animation:popIn .6s cubic-bezier(.34,1.56,.64,1) both"><div style="font-size:48px;margin-bottom:6px">💍✨</div><h2 style="font-size:26px;margin:0 0 10px;color:#ffe4e6">Bismillah ya, Keisya... ❤️</h2><p style="font-size:17px;line-height:1.6;color:#fdf2f8;margin:0 0 14px">Makasih udah percaya sama aku. Aku bakal selalu usahain yang terbaik buat kita dan jaga kamu selamanya.</p><div style="font-size:20px;font-weight:700;color:#fbcfe8">Love you always, sayang. 🥰</div></div>';
   ans.classList.add('on');
   vib([80,50,80,50,160]);
   for(let k=0;k<6;k++)setTimeout(()=>burst(innerWidth*(0.15+0.14*k),innerHeight*(0.25+0.1*(k%3)),26),k*300);
