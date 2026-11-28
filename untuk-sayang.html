@@ -533,6 +533,7 @@ function finale(){
   vib(25);
  }
  no.addEventListener('pointerdown',dodge);
+ no.addEventListener('click',function(e){e.preventDefault();e.stopPropagation()});
  no.addEventListener('pointerenter',function(e){if(e.pointerType=='mouse')dodge(e)});
 
  ya.addEventListener('click',function(){
