@@ -103,15 +103,19 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 #mc{display:none;position:fixed;inset:0;z-index:150;background:var(--bg);flex-direction:column;align-items:center;justify-content:center;gap:24px;font-size:20px}
 #mc.on{display:flex}#mc .mi{width:84px;height:84px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-size:34px;animation:rp 1.2s infinite}
 @keyframes rp{0%{box-shadow:0 0 0 0 rgba(26,115,232,.5)}100%{box-shadow:0 0 0 36px rgba(26,115,232,0)}}
-#fin{display:none;position:fixed;inset:0;z-index:120;overflow:auto;color:#fff;background:radial-gradient(circle at 25% 15%,#ff8fb1,#8e24aa 60%,#2a0a3a)}
+#fin{display:none;position:fixed;inset:0;z-index:120;overflow:auto;color:#fff;background:radial-gradient(circle at 25% 15%,#ff758f,#8e24aa 55%,#1f052b);backdrop-filter:blur(6px)}
 #fin.on{display:block}
-#fin .w{min-height:100%;max-width:520px;margin:auto;padding:calc(56px + env(safe-area-inset-top,0px)) 24px calc(40px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center;gap:18px;font:20px/1.6 Georgia,serif;text-align:center}
-#fin .w>*{margin:0;opacity:0;transform:translateY(10px);transition:opacity .9s,transform .9s}#fin .w>.on{opacity:1;transform:none}
-#fin .q{font-size:26px;font-weight:700}
-#fin .bt{display:flex;gap:14px;justify-content:center;align-items:center;min-height:90px}
-#fin button{font:700 17px Arial,sans-serif;border:0;border-radius:26px;padding:14px 26px;cursor:pointer}
-#fin .ya{background:#fff;color:#c2185b;transition:transform .2s}#fin .no{background:rgba(255,255,255,.25);color:#fff}
-#fin .cx{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:14px;background:none;font-size:28px;color:#fff;padding:6px 12px}
+#fin .w{min-height:100%;max-width:540px;margin:auto;padding:calc(50px + env(safe-area-inset-top,0px)) 20px calc(50px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;justify-content:center;gap:18px;font:20px/1.65 Georgia,serif;text-align:center}
+#fin .card{background:rgba(255,255,255,0.1);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,0.22);border-radius:28px;padding:32px 20px;box-shadow:0 14px 40px rgba(0,0,0,0.35);display:flex;flex-direction:column;gap:16px}
+#fin .card>*{margin:0;opacity:0;transform:translateY(12px);transition:opacity .9s ease,transform .9s ease}
+#fin .card>.on{opacity:1;transform:none}
+#fin .q{font-size:26px;font-weight:700;color:#ffe4e6;text-shadow:0 2px 12px rgba(244,63,94,0.5);margin-top:6px}
+#fin .bt{display:flex;gap:16px;justify-content:center;align-items:center;min-height:96px;margin-top:8px}
+#fin button{font:700 17px Arial,sans-serif;border:0;border-radius:28px;padding:14px 28px;cursor:pointer;user-select:none;outline:0}
+#fin .ya{background:linear-gradient(135deg,#ff4081,#e91e63);color:#fff;box-shadow:0 6px 20px rgba(233,30,99,0.45);transition:transform .3s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+#fin .no{background:rgba(255,255,255,.2);backdrop-filter:blur(8px);color:#fff;border:1px solid rgba(255,255,255,.3);transition:all .35s cubic-bezier(.34,1.56,.64,1);box-shadow:0 4px 14px rgba(0,0,0,0.2)}
+#fin .cx{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));right:14px;background:rgba(255,255,255,0.15);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;font-size:20px;color:#fff;cursor:pointer;border:0;backdrop-filter:blur(4px);z-index:100}
+.puff{position:fixed;pointer-events:none;z-index:1000;font-size:24px;animation:pff .6s ease-out forwards}@keyframes pff{0%{transform:scale(.5) translate(-50%,-50%);opacity:1}100%{transform:scale(1.4) translate(-50%,-120%);opacity:0}}
 @media(min-width:700px){#imgv{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:900px){.gh,.mn,.rs,#nores,#imgv,#tabv{max-width:840px}body{font-size:15px}.gh .gl{font-size:30px}}
 @media(prefers-reduced-motion:reduce){.pulse,.pin,#mc .mi{animation:none}}
@@ -235,8 +239,8 @@ svg.i{width:1em;height:1em;fill:none;stroke:currentColor;stroke-width:1.8;stroke
 var CFG={nama:'Keisya',dari:'Aku',
  fakta:[['Lahir','Tanggal lahirnya di sini'],['Julukan','Nomor 1 di dunia'],['Pasangan','Pacarnya yang paling beruntung'],['Dikenal karena','Senyum dan hati yang hangat'],['Domisili','Metro Royal Garden, Cilegon, Banten, dan di hatiku']],
  vcap:['Hai sayang','Ini video kecil untukmu','Setiap foto punya cerita','Terima kasih sudah ada','Aku sayang kamu'],
- surat:['Hai sayang','Halaman ini kubuat cuma untuk bilang satu hal.','Dari semua hasil pencarian di dunia, kamu tetap yang nomor 1 di hatiku.','Terima kasih sudah sabar, hangat, dan jadi rumah untukku.'],
- tanya:'Mau jadi pacarku lagi hari ini, besok, dan seterusnya?'};
+ surat:['Hai Keisya sayang... ❤️','Halaman ini kubuat khusus buat kamu, untuk ngingetin betapa berharganya kamu di hidup aku.','Dari miliaran orang di dunia, kamu satu-satunya yang selalu berhasil bikin aku jatuh cinta setiap hari.','Aku sayang banget sama kamu... Sabar dan tunggu aku ya, sampai waktunya tiba.'],
+ tanya:'Kamu mau kan jadi istri aku nanti? 💍❤️'};
 var PH=[
   {s:'img/foto-1.jpg',c:''},
   {s:'img/foto-2.jpg',c:''},
@@ -437,14 +441,51 @@ function lbClose(){$('lb').classList.remove('on');document.body.style.overflow='
 var sx=0;$('lbi').addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});$('lbi').addEventListener('touchend',e=>{var d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40){lbI+=d<0?1:-1;lbShow()}});
 document.addEventListener('keydown',e=>{if($('lb').classList.contains('on')){if(e.key=='ArrowRight'){lbI++;lbShow()}if(e.key=='ArrowLeft'){lbI--;lbShow()}if(e.key=='Escape')lbClose()}if(e.key=='Enter'&&e.target.id=='nxt')finale()});
 
+var actx=null;
+function getAC(){if(!actx)actx=new(window.AudioContext||window.webkitAudioContext)();if(actx.state==='suspended')actx.resume();return actx}
+function sndDodge(){try{var c=getAC(),t=c.currentTime,o=c.createOscillator(),g=c.createGain();o.type='sine';o.frequency.setValueAtTime(280,t);o.frequency.exponentialRampToValueAtTime(750,t+0.07);o.frequency.exponentialRampToValueAtTime(320,t+0.18);g.gain.setValueAtTime(0.28,t);g.gain.exponentialRampToValueAtTime(0.01,t+0.18);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+0.19)}catch(e){}}
+function sndMau(){try{var c=getAC(),notes=[523.25,659.25,783.99,1046.50,1318.51,1567.98];notes.forEach(function(f,i){var o=c.createOscillator(),g=c.createGain(),t=c.currentTime+i*0.08;o.type='triangle';o.frequency.setValueAtTime(f,t);g.gain.setValueAtTime(0.22,t);g.gain.exponentialRampToValueAtTime(0.001,t+0.55);o.connect(g);g.connect(c.destination);o.start(t);o.stop(t+0.56)})}catch(e){}}
+
 function finale(){
  var f=$('fin'),w=f.querySelector('.w');f.classList.add('on');document.body.style.overflow='hidden';f.scrollTop=0;
- w.innerHTML=CFG.surat.map(t=>'<p>'+t+'</p>').join('')+'<p class="q">'+CFG.tanya+'</p><div class="bt"><button class="ya">Mau</button><button class="no">Tidak</button></div><p></p>';
- [].forEach.call(w.children,(e,i)=>setTimeout(()=>e.classList.add('on'),600+i*1600));
- var n=0,no=w.querySelector('.no'),ya=w.querySelector('.ya'),L=['Tidak','Yakin?','Coba pikir lagi','Tombolnya licin','Pencet Mau aja deh'];
- function dodge(e){e.preventDefault();n++;no.textContent=L[Math.min(n,4)];ya.style.transform='scale('+Math.min(1+n*.18,2.1)+')';no.style.position='fixed';no.style.zIndex=5;no.style.left=(10+Math.random()*(innerWidth-no.offsetWidth-20))+'px';no.style.top=(10+Math.random()*(innerHeight-no.offsetHeight-20))+'px';vib(20)}
- no.addEventListener('pointerdown',dodge);no.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')dodge(e)});
- ya.addEventListener('click',()=>{w.querySelector('.bt').style.display='none';var l=w.lastChild;l.textContent='Yeay! Aku sayang kamu, '+CFG.nama+'';l.style.fontSize='26px';vib([60,40,60,40,120]);for(let k=0;k<4;k++)setTimeout(()=>burst(innerWidth*(.2+.2*k),innerHeight*.4,24),k*350)});
+ w.innerHTML='<div class="card">'+CFG.surat.map(t=>'<p>'+t+'</p>').join('')+'<p class="q">'+CFG.tanya+'</p><div class="bt"><button class="ya">Mau</button><button class="no">Tidak</button></div><div id="ans"></div></div>';
+ var card=w.querySelector('.card');
+ [].forEach.call(card.children,(e,i)=>setTimeout(()=>e.classList.add('on'),450+i*1500));
+ var n=0,no=card.querySelector('.no'),ya=card.querySelector('.ya'),ans=$('ans');
+ var L=['Tidak','Yakin nih? 🥺','Eits, gak kena 😜','Tombolnya kaboor! 🏃‍♂️💨','Licin banget kan? 😝','Klik Mau aja yuk 💖','Gabisa nolak pokoknya! 🥰','Harus MAU titik! 💍❤️'];
+ function dodge(e){
+  e.preventDefault();n++;sndDodge();
+  var r=no.getBoundingClientRect();
+  var pf=document.createElement('span');pf.className='puff';pf.textContent=['💨','😜','✨','🙈','🏃‍♂️'][n%5];
+  pf.style.left=(r.left+r.width/2)+'px';pf.style.top=(r.top+r.height/2)+'px';document.body.appendChild(pf);
+  setTimeout(()=>pf.remove(),600);
+  no.textContent=L[Math.min(n,L.length-1)];
+  ya.style.transform='scale('+Math.min(1+n*0.16,2.2)+')';
+  ya.style.boxShadow='0 0 '+(16+n*6)+'px rgba(255,64,129,0.85)';
+  if(n>=3)ya.innerHTML='Mau Banget! 💍❤️';
+  var padX=20,padTop=60,padBtm=60;
+  var bW=Math.max(no.offsetWidth,110),bH=Math.max(no.offsetHeight,44);
+  var maxL=innerWidth-bW-padX,maxT=innerHeight-bH-padBtm;
+  var newL=Math.max(padX,Math.floor(Math.random()*maxL));
+  var newT=Math.max(padTop,Math.floor(Math.random()*(maxT-padTop)+padTop));
+  var rot=(Math.random()*24-12);
+  no.style.position='fixed';no.style.zIndex='999';
+  no.style.left=newL+'px';no.style.top=newT+'px';
+  no.style.transform='rotate('+rot+'deg)';
+  vib(25);
+ }
+ no.addEventListener('pointerdown',dodge);
+ no.addEventListener('pointerenter',e=>{if(e.pointerType=='mouse')dodge(e)});
+ ya.addEventListener('click',()=>{
+  sndMau();
+  card.querySelector('.bt').style.display='none';
+  card.querySelector('.q').style.display='none';
+  no.style.display='none';
+  ans.innerHTML='<div style="margin-top:10px"><div style="font-size:52px;margin-bottom:8px">💍✨</div><h2 style="font-size:28px;margin:0 0 10px;color:#ffe4e6;text-shadow:0 2px 12px rgba(244,63,94,0.5)">Bismillah ya sayang... ❤️</h2><p style="font-size:18px;line-height:1.6;color:#fff;margin:0 0 14px">Terima kasih sudah memilih aku. Aku janji bakal terus berusaha dan berjuang jadi yang terbaik buat kamu selamanya.</p><div style="font-size:22px;font-weight:700;color:#ffd1dc">I love you so much, Keisya! 🥰</div></div>';
+  ans.classList.add('on');
+  vib([80,50,80,50,160]);
+  for(let k=0;k<6;k++)setTimeout(()=>burst(innerWidth*(0.15+0.14*k),innerHeight*(0.25+0.1*(k%3)),26),k*300);
+ });
  f.querySelector('.cx').onclick=()=>{f.classList.remove('on');document.body.style.overflow=''};
 }
 
