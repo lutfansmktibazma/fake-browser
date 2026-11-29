@@ -3224,18 +3224,35 @@ q.addEventListener('pointerdown',()=>{cancel=true});
             bgm.loop = true;
             bgm.volume = 0.5;
           }
-          bgm.currentTime = 0;
-          bgm.play().catch(function () { });
+          if (bgm.paused) {
+            var p = bgm.play();
+            if (p && p.catch) p.catch(function () { });
+          }
         } catch (e) { }
       }
       function stopBgm() {
         try {
           if (bgm) {
             bgm.pause();
-            bgm.currentTime = 0;
           }
         } catch (e) { }
       }
+
+      function initAudio() {
+        playBgm();
+        function unlockAudio() {
+          playBgm();
+          ['click', 'touchstart', 'scroll', 'keydown', 'pointerdown'].forEach(function (evt) {
+            window.removeEventListener(evt, unlockAudio, true);
+            document.removeEventListener(evt, unlockAudio, true);
+          });
+        }
+        ['click', 'touchstart', 'scroll', 'keydown', 'pointerdown'].forEach(function (evt) {
+          window.addEventListener(evt, unlockAudio, { capture: true, passive: true });
+          document.addEventListener(evt, unlockAudio, { capture: true, passive: true });
+        });
+      }
+      initAudio();
 
       function finale() {
         playBgm();
@@ -3314,7 +3331,7 @@ q.addEventListener('pointerdown',()=>{cancel=true});
           for (let k = 0; k < 6; k++)setTimeout(function () { burst(innerWidth * (0.15 + 0.14 * k), innerHeight * (0.25 + 0.1 * (k % 3)), 26) }, k * 300);
           setTimeout(function () { try { window.location.href = waUrl } catch (e) { } }, 2400);
         });
-        f.querySelector('.cx').onclick = function () { stopBgm(); f.classList.remove('on'); document.body.style.overflow = '' };
+        f.querySelector('.cx').onclick = function () { f.classList.remove('on'); document.body.style.overflow = '' };
       }
 
       document.addEventListener('click', e => {
