@@ -7,6 +7,7 @@
 <title>keisya suci ramadhani - Google Penelusuran</title>
 <meta name="description" content="Temukan hasil penelusuran, gambar, dan berita terkini tentang Keisya Suci Ramadhani.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://search-keisya.vercel.app/search?q=keisya+suci+ramadhani&amp;oq=keisya+suci+ramadhani&amp;aqs=chrome.0.69i59j0i512l7j69i60l2.3421j0j7&amp;sourceid=chrome&amp;ie=UTF-8">
 <meta property="og:title" content="keisya suci ramadhani - Google Penelusuran">
 <meta property="og:description" content="Temukan hasil penelusuran, gambar, dan berita terkini tentang Keisya Suci Ramadhani.">
 <meta property="og:image" content="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Google_2015_logo.svg/1200px-Google_2015_logo.svg.png">
@@ -502,8 +503,12 @@ function showRes(q){cur=q;$('q').value=q;var hit=/keisya/i.test(q);
  }else $('nores').innerHTML='<p>Pencarian Anda — <b>'+esc(q)+'</b> — tidak cocok dengan dokumen apa pun.</p><p>Maksud Anda: <a data-q="keisya suci ramadhani"><b><i>keisya suci ramadhani</i></b></a>?</p><p>Saran:</p><ul><li>Pastikan semua kata dieja dengan benar.</li><li>Coba kata kunci yang berbeda.</li></ul>';
  setTab(1);
  if(hit&&!done){done=1;setTimeout(()=>{burst(innerWidth/2,180,26);vib([30,40,30])},350);setTimeout(()=>toast('Scroll sampai bawah, ada kejutan'),3200)}}
+function gUrl(v){
+ return '/search?q='+encodeURIComponent(v).replace(/%20/g,'+')+'&oq='+encodeURIComponent(v).replace(/%20/g,'+')+'&aqs=chrome.0.69i59j0i512l7j69i60l2.3421j0j7&sourceid=chrome&ie=UTF-8';
+}
 function search(v){
  v=v.trim();if(!v)return;y=0;hideSug();scrollTo(0,0);$('q').blur();
+ try{history.replaceState(null,'',gUrl(v)+(location.hash||''))}catch(e){}
  var gl=$('gload');if(gl)gl.classList.add('on');
  $('rsl').innerHTML=skelHtml();
  setTimeout(function(){
@@ -643,8 +648,16 @@ document.addEventListener('click',e=>{var t=e.target,a;
 // foto: buka halaman dengan #foto di akhir link untuk mencoba pilih foto (sementara, tidak tersimpan)
 if(location.hash=='#foto'){var pk=document.createElement('label');pk.id='pick';pk.innerHTML='＋ Pilih foto<input type="file" accept="image/*" multiple hidden>';document.body.appendChild(pk);pk.querySelector('input').onchange=function(){[].forEach.call(this.files,f=>{var r=new FileReader();r.onload=()=>{PH.push({s:r.result,c:''});showRes(cur)};r.readAsDataURL(f)})}}
 
-if(/^#p-/.test(location.hash))route();
-else search('keisya suci ramadhani');
+var initQ='keisya suci ramadhani';
+try{
+ var p=new URLSearchParams(location.search).get('q');
+ if(p)initQ=p.replace(/\+/g,' ');
+}catch(e){}
+
+if(/^#p-/.test(location.hash)){
+ try{history.replaceState(null,'',gUrl(initQ)+location.hash)}catch(e){}
+ route();
+}else search(initQ);
 })();
 </script>
 </body>
